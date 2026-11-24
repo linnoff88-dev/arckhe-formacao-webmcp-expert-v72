@@ -41,7 +41,7 @@
           "icone": "lupa",
           "titulo": "Descubrimiento",
           "sub": "llms.txt",
-          "detalhe": "Propuesta del 03/09/2024, modificada el 10/08/2026. Sin efecto medido en citación; reportado por SE Ranking (~10% de adopción, ninguna correlación con citaciones), no confirmado el 19/10/2026. Decisión: Formación inemaSEO."
+          "detalhe": "Propuesta del 03/09/2024, modificada el 10/08/2026. Sin efecto medido en citación; reportado por SE Ranking (~10% de adopción, ninguna correlación con citaciones), no confirmado el 19/10/2026. Decisión: Formación ARCKHÉSEO."
         },
         {
           "icone": "chip",
@@ -81,7 +81,7 @@
           "detalhe": "¿Quien llega es quien dice ser? draft-ietf-webbotauth-httpsig-protocol-00 (sep/2026), aún no es RFC. Dueño: curso 4."
         }
       ],
-      "legenda": "Ninguno de estos es factor de ranking. La citación en las IAs es tema de la Formación inemaSEO."
+      "legenda": "Ninguno de estos es factor de ranking. La citación en las IAs es tema de la Formación ARCKHÉSEO."
     },
     {
       "tipo": "passos",
@@ -134,7 +134,7 @@
         {
           "rot": "Archivo · kit/vizinhos/agenda-oficinas.json",
           "icone": "arquivo",
-          "conteudo": "{\n  \"site\": \"Agenda de oficinas (exemplo do kit)\",\n  \"decisoes\": [\n    { \"nome\": \"WebMCP\", \"decisao\": \"adotar\", \"motivo\": \"a página já tem as ferramentas, com detecção e fallback\", \"revisar_em\": \"2027-01-15\", \"fallback\": \"formulário da página\" },\n    { \"nome\": \"MCP\", \"decisao\": \"adotar\", \"motivo\": \"o mesmo serviço atende agentes fora do navegador\" },\n    { \"nome\": \"NLWeb\", \"decisao\": \"esperar\", \"motivo\": \"a agenda é pequena; as ferramentas já respondem\" },\n    { \"nome\": \"llms.txt\", \"decisao\": \"esperar\", \"motivo\": \"sem efeito medido; a decisão é da Formação inemaSEO\" },\n    { \"nome\": \"A2A\", \"decisao\": \"nao-se-aplica\", \"motivo\": \"o site não tem agente próprio para conversar com outro\" },\n    { \"nome\": \"ACP\", \"decisao\": \"nao-se-aplica\", \"motivo\": \"as oficinas são gratuitas: não há compra\" },\n    { \"nome\": \"AP2\", \"decisao\": \"nao-se-aplica\", \"motivo\": \"nenhum pagamento passa pelo site\" },\n    { \"nome\": \"Web Bot Auth\", \"decisao\": \"esperar\", \"motivo\": \"rascunho no IETF; rever quando o curso 4 for aplicado ao site\" }\n  ]\n}"
+          "conteudo": "{\n  \"site\": \"Agenda de oficinas (exemplo do kit)\",\n  \"decisoes\": [\n    { \"nome\": \"WebMCP\", \"decisao\": \"adotar\", \"motivo\": \"a página já tem as ferramentas, com detecção e fallback\", \"revisar_em\": \"2027-01-15\", \"fallback\": \"formulário da página\" },\n    { \"nome\": \"MCP\", \"decisao\": \"adotar\", \"motivo\": \"o mesmo serviço atende agentes fora do navegador\" },\n    { \"nome\": \"NLWeb\", \"decisao\": \"esperar\", \"motivo\": \"a agenda é pequena; as ferramentas já respondem\" },\n    { \"nome\": \"llms.txt\", \"decisao\": \"esperar\", \"motivo\": \"sem efeito medido; a decisão é da Formação ARCKHÉSEO\" },\n    { \"nome\": \"A2A\", \"decisao\": \"nao-se-aplica\", \"motivo\": \"o site não tem agente próprio para conversar com outro\" },\n    { \"nome\": \"ACP\", \"decisao\": \"nao-se-aplica\", \"motivo\": \"as oficinas são gratuitas: não há compra\" },\n    { \"nome\": \"AP2\", \"decisao\": \"nao-se-aplica\", \"motivo\": \"nenhum pagamento passa pelo site\" },\n    { \"nome\": \"Web Bot Auth\", \"decisao\": \"esperar\", \"motivo\": \"rascunho no IETF; rever quando o curso 4 for aplicado ao site\" }\n  ]\n}"
         }
       ]
     },
@@ -235,7 +235,7 @@
         {
           "p": "¿Por qué \"sube el sitio en el ranking de las IAs\" no sirve como motivo para adoptar llms.txt?",
           "opcoes": [
-            "Porque no hay efecto medido; la citación en las IAs es tema de inemaSEO.",
+            "Porque no hay efecto medido; la citación en las IAs es tema de ARCKHÉSEO.",
             "Porque llms.txt solo funciona en sitios con WebMCP activo.",
             "Porque el script no acepta un motivo con más de cinco palabras seguidas.",
             "Porque llms.txt fue eliminado de la propuesta en 2026."
@@ -306,8 +306,8 @@
           "icone": "cadeado"
         },
         {
-          "t": "Formación inemaSEO: citación en las IAs",
-          "href": "https://inematds.github.io/formacao-inemaseo-ias-v72/es/",
+          "t": "Formación ARCKHÉSEO: citación en las IAs",
+          "href": "https://linnoff88-dev.github.io/
           "icone": "lupa"
         }
       ]

@@ -1,21 +1,21 @@
 {
   "id": "formacao-webmcp-expert-v72",
   "lang": "es",
-  "url": "https://inematds.github.io/formacao-webmcp-expert-v72/es/",
+  "url": "https://linnoff88-dev.github.io/
   "nome": "WebMCP en producción",
   "sub": "Formación WebMCP · curso 5",
   "volta": {
     "t": "Área WebMCP",
-    "href": "https://eventos.inema.pro/webmcp/"
+    "href": "https://eventos.ARCKHÉ.pro/webmcp/"
   },
   "lado_card": {
     "rot": "Formación WebMCP",
     "t": "Curso 5 de 6",
     "texto": "El último curso: una regla servida por la pantalla, por WebMCP y por MCP, con registro, batería congelada, vigía de spec, gobernanza e informe. El kit funciona sin costo.",
     "link": "Abrir la carpeta kit/ en GitHub",
-    "href": "https://github.com/inematds/formacao-webmcp-expert-v72/tree/main/kit"
+    "href": "https://github.com/linnoff88-dev/formacao-webmcp-expert-v72/tree/main/kit"
   },
-  "rodape": "INEMA.CLUB · contenido abierto y gratuito · formato INEMA Learning v7.2 · Formación WebMCP, curso 5 de 6 · <a href=\"https://eventos.inema.pro/webmcp/\">eventos.inema.pro/webmcp</a> · <a href=\"https://github.com/inematds/formacao-webmcp-expert-v72/tree/main/kit\">kit del curso en GitHub</a> · <a href=\"https://inema.club/\">inema.club</a>",
+  "rodape": "ARCKHÉ AI · contenido abierto y gratuito · formato ARCKHÉ Learning v7.2 · Formación WebMCP, curso 5 de 6 · <a href=\"https://eventos.ARCKHÉ.pro/webmcp/\">eventos.ARCKHÉ.pro/webmcp</a> · <a href=\"https://github.com/linnoff88-dev/formacao-webmcp-expert-v72/tree/main/kit\">kit del curso en GitHub</a> · <a href=\"https://ARCKHÉ AI/\">ARCKHÉ AI</a>",
   "videos": {},
   "inicio": {
     "kicker": "Formación WebMCP · curso 5 de 6 · el último · 8 clases",
@@ -24,7 +24,7 @@
     "cta": "Empezar por la clase 1",
     "cta2": {
       "t": "Ver el área de la formación",
-      "href": "https://eventos.inema.pro/webmcp/"
+      "href": "https://eventos.ARCKHÉ.pro/webmcp/"
     },
     "capa_alt": "Pequeña sala de operaciones oscura con un monitor que muestra un navegador y un rack con luces blancas, cables conectados a un hub.",
     "numeros": [
@@ -83,7 +83,7 @@
           "rot": "Curso 0",
           "t": "Base: cómo los agentes usan un sitio",
           "l": "Leer, operar la pantalla o llamar a una herramienta; árbol de accesibilidad; estable × borrador; diagnóstico de tu sitio.",
-          "href": "https://inematds.github.io/formacao-webmcp-base-v72/es/",
+          "href": "https://linnoff88-dev.github.io/
           "href_idioma": true,
           "img": "assets/img/cursos/base.jpg"
         },
@@ -91,7 +91,7 @@
           "rot": "Curso 1",
           "t": "Servidor MCP de tu servicio",
           "l": "SDK oficial v2 en la revisión 2026-07-28: herramientas, Streamable HTTP sin estado, MRTR, OAuth y MCP Apps.",
-          "href": "https://inematds.github.io/formacao-webmcp-mcp-v72/es/",
+          "href": "https://linnoff88-dev.github.io/
           "href_idioma": true,
           "img": "assets/img/cursos/mcp.jpg"
         },
@@ -99,7 +99,7 @@
           "rot": "Curso 2",
           "t": "WebMCP en tu sitio",
           "l": "document.modelContext con detección y fallback, ciclo de vida, anotaciones, confirmación y batería en los tres modos.",
-          "href": "https://inematds.github.io/formacao-webmcp-site-v72/es/",
+          "href": "https://linnoff88-dev.github.io/
           "href_idioma": true,
           "img": "assets/img/cursos/site.jpg"
         },
@@ -107,7 +107,7 @@
           "rot": "Curso 3",
           "t": "Agentes de navegador",
           "l": "Prueba tu sitio como lo ve el agente: Playwright MCP, Chrome DevTools MCP y la batería de tareas de tu sitio.",
-          "href": "https://inematds.github.io/formacao-webmcp-navegador-v72/es/",
+          "href": "https://linnoff88-dev.github.io/
           "href_idioma": true,
           "img": "assets/img/cursos/navegador.jpg"
         },
@@ -115,7 +115,7 @@
           "rot": "Curso 4",
           "t": "Seguridad entre el sitio y el agente",
           "l": "Prompt injection, dato como dato, confirmación, exposición, servidor seguro e identidad de quien llega.",
-          "href": "https://inematds.github.io/formacao-webmcp-seguranca-v72/es/",
+          "href": "https://linnoff88-dev.github.io/
           "href_idioma": true,
           "img": "assets/img/cursos/seguranca.jpg"
         },
@@ -123,7 +123,7 @@
           "rot": "Curso 5 · estás aquí",
           "t": "WebMCP en producción",
           "l": "Tres superficies, registro, batería congelada, vigía de spec, gobernanza y el informe de tu sitio.",
-          "href": "https://inematds.github.io/formacao-webmcp-expert-v72/es/",
+          "href": "https://linnoff88-dev.github.io/
           "img": "assets/img/cursos/expert.jpg"
         }
       ]

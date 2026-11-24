@@ -74,7 +74,7 @@
     {
       "tipo": "passos",
       "titulo": "Niveles de autonomía",
-      "sub": "Del modelo de constitución de agentes de INEMA, aplicado a las herramientas del sitio.",
+      "sub": "Del modelo de constitución de agentes de ARCKHÉ, aplicado a las herramientas del sitio.",
       "passos": [
         {
           "titulo": "3",
@@ -275,17 +275,17 @@
       "links": [
         {
           "t": "Constitución de agentes: niveles de autonomía",
-          "href": "https://github.com/inematds/constituicao-agentes",
+          "href": "https://github.com/linnoff88-dev/constituicao-agentes",
           "icone": "escudo"
         },
         {
           "t": "Curso 4: confirmación y exposición a fondo",
-          "href": "https://inematds.github.io/formacao-webmcp-seguranca-v72/es/",
+          "href": "https://linnoff88-dev.github.io/
           "icone": "cadeado"
         },
         {
           "t": "Curso 2, clase 7: el validador de catálogo",
-          "href": "https://inematds.github.io/formacao-webmcp-site-v72/es/aulas/catalogo/",
+          "href": "https://linnoff88-dev.github.io/
           "icone": "chip"
         }
       ]

@@ -74,7 +74,7 @@
     {
       "tipo": "passos",
       "titulo": "Autonomy levels",
-      "sub": "From INEMA's agent constitution model, applied to the site's tools.",
+      "sub": "From ARCKHÉ's agent constitution model, applied to the site's tools.",
       "passos": [
         {
           "titulo": "3",
@@ -275,17 +275,17 @@
       "links": [
         {
           "t": "Agent constitution: autonomy levels",
-          "href": "https://github.com/inematds/constituicao-agentes",
+          "href": "https://github.com/linnoff88-dev/constituicao-agentes",
           "icone": "escudo"
         },
         {
           "t": "Course 4: confirmation and exposure in depth",
-          "href": "https://inematds.github.io/formacao-webmcp-seguranca-v72/en/",
+          "href": "https://linnoff88-dev.github.io/
           "icone": "cadeado"
         },
         {
           "t": "Course 2, lesson 7: the catalog validator",
-          "href": "https://inematds.github.io/formacao-webmcp-site-v72/en/aulas/catalogo/",
+          "href": "https://linnoff88-dev.github.io/
           "icone": "chip"
         }
       ]

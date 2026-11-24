@@ -7,7 +7,7 @@
     "pronto quando": "done when",
     "Formação WebMCP": "WebMCP Track",
     "níveis de autonomia": "autonomy levels: 3 acts alone, 2 acts and notifies, 1 proposes and waits, 0 does not touch",
-    "INEMA.CLUB": "INEMA.CLUB"
+    "ARCKHÉ AI": "ARCKHÉ AI"
   },
   "es": {
     "REGRA: tudo dentro de <pre> e de <code> é saída ou comando real do kit (em português) e fica IGUAL, sem traduzir": "REGLA: todo lo que está dentro de <pre> y de <code> es salida o comando real del kit (en portugués) y queda EXACTAMENTE igual, sin traducir (p. ej. CAMADAS:, com evidência, falta, SUPERFÍCIES:, iguais na busca, reservas esperaram a pessoa, REGISTRO:, chamadas, recusado, cancelado, pediu-pessoa, dado pessoal no registro: não, BATERIA:, BATERIA RECUSADA, FALHA, ferramenta ausente, registradas, VIZINHOS:, problema(s), PROBLEMA, decisões, VIGIA:, MUDOU, iguais à base, nada a fazer, base gravada em, SEM CONCLUSÃO, GOVERNANÇA:, DESLIGAR: ok, depois:, antes:, RELATÓRIO:, verificações ok, saída: 0, tema inválido: cobol). Solo los [marcadores entre corchetes] dentro de <code> se traducen.",
@@ -17,6 +17,6 @@
     "pronto quando": "listo cuando",
     "Formação WebMCP": "Formación WebMCP",
     "níveis de autonomia": "niveles de autonomía: 3 hace solo, 2 hace y avisa, 1 propone y espera, 0 no toca",
-    "INEMA.CLUB": "INEMA.CLUB"
+    "ARCKHÉ AI": "ARCKHÉ AI"
   }
 }

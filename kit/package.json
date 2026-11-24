@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "type": "module",
-  "description": "Kit do curso WebMCP em produção (Formação WebMCP, curso 5, INEMA.CLUB). Uma ação em três superfícies (HTML, WebMCP, MCP), registro de chamadas, bateria congelada, vigia de spec, governança e relatório. Versões fixadas em 19/10/2026.",
+  "description": "Kit do curso WebMCP em produção (Formação WebMCP, curso 5, ARCKHÉ AI). Uma ação em três superfícies (HTML, WebMCP, MCP), registro de chamadas, bateria congelada, vigia de spec, governança e relatório. Versões fixadas em 19/10/2026.",
   "scripts": {
     "postinstall": "node scripts/copiar-polyfill.mjs",
     "test": "node scripts/bateria.mjs"

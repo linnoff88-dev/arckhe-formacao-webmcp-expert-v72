@@ -1,6 +1,6 @@
 camadas · ~/projetos/formacao-webmcp-expert-v72/kit · 31 arquivos lidos
 ok    1 Descoberta               pagina/robots.txt
-        estável (robots, sitemap); llms.txt sem efeito medido · onde: Formação inemaSEO
+        estável (robots, sitemap); llms.txt sem efeito medido · onde: Formação ARCKHÉSEO
 ok    2 Ferramentas              pagina/ferramentas.mjs
         rascunho CG de 16/10/2026 (document.modelContext) · onde: curso 2
 ok    3 Contrato                 pagina/ferramentas.mjs

@@ -19,4 +19,4 @@ node scripts/relatorio.mjs     # as sete verificações e o relatório datado (s
 | `lib/` | `navegador.mjs` (do curso 2: modos `sem`, `polyfill` com `@mcp-b/webmcp-polyfill` 6.0.3 não oficial, `nativo` com `--enable-features=WebMCPTesting`) e `mcp.mjs` (cliente MCP no mesmo processo) |
 | `blocos/`, `saidas/`, `capturar.sh` | os blocos "Terminal" do curso e as saídas capturadas |
 
-Curso: https://inematds.github.io/formacao-webmcp-expert-v72/ · conteúdo aberto e gratuito do INEMA.CLUB.
+Curso: https://linnoff88-dev.github.io/ · conteúdo aberto e gratuito do ARCKHÉ AI.

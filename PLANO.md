@@ -1,10 +1,10 @@
 # PLANO — WebMCP em produção (Formação WebMCP, curso 5 de 6, o último) · 19/10/2026
 
-Repo `inematds/formacao-webmcp-expert-v72`. Público: quem fez o curso 2 (WebMCP na página) e o 4 (segurança); sai com o projeto final — página + servidor MCP + bateria + relatório — e um plano de manutenção para quando a spec mudar.
+Repo `linnoff88-dev/formacao-webmcp-expert-v72`. Público: quem fez o curso 2 (WebMCP na página) e o 4 (segurança); sai com o projeto final — página + servidor MCP + bateria + relatório — e um plano de manutenção para quando a spec mudar.
 
 Fontes de verdade: rascunho do W3C Web Machine Learning CG de **16/10/2026** (`document.modelContext`); MCP **2026-07-28** (SDK oficial v2 2.3.1); `../wifi/longrun/2026-10-19-formacao-webmcp-v72/{CURRICULO,PESQUISA-ESTADO-DA-ARTE,AUDITORIA-LOCAL,BRIEF-CURSO}.md`; convenções do piloto (`formacao-webmcp-site-v72/PLANO.md` §"Convenções para os cursos irmãos"). Comportamento medido no **Chromium 156.0.8078.4 do Playwright 1.64.0** (nativo = `--enable-features=WebMCPTesting`) e no **@mcp-b/webmcp-polyfill 6.0.3**.
 
-Fora do escopo (só link para o dono): API WebMCP em si (curso 2), servidor MCP, transporte, OAuth e ligar ao Claude Code/Codex (curso 1), agentes de navegador e Playwright/DevTools MCP (curso 3), prompt injection, `exposedTo`, Web Bot Auth (curso 4), evals a fundo (`loop-r-eng-verificacao-v72`), GEO/llms.txt/nota de prontidão (Formação inemaSEO).
+Fora do escopo (só link para o dono): API WebMCP em si (curso 2), servidor MCP, transporte, OAuth e ligar ao Claude Code/Codex (curso 1), agentes de navegador e Playwright/DevTools MCP (curso 3), prompt injection, `exposedTo`, Web Bot Auth (curso 4), evals a fundo (`loop-r-eng-verificacao-v72`), GEO/llms.txt/nota de prontidão (Formação ARCKHÉSEO).
 
 ## Conferência das fontes (passo 0 do BRIEF)
 
@@ -36,12 +36,12 @@ O curso antigo (`webmcp-5-expert`, commit c1ee007, 05/10/2026) tem 4 módulos pu
 | "matrix: browser × webmcp_surface × agent_provider × journey" (4-4) | confere em parte | aulas 4 e 8: matriz real = sem / polyfill / nativo / mcp |
 | Snapshot da spec de 17/09/2026 (`docs/snapshot-especificacao.md`) | **velho** | 16/10/2026; a vigia da aula 6 mostra a diferença ao vivo (`MUDOU spec_data 2026-09-17 → 2026-10-16`) |
 
-### Área `inemaeventos/webmcp/index.html` (§01 e §04, commit c9b36eb)
+### Área `ARCKHÉeventos/webmcp/index.html` (§01 e §04, commit c9b36eb)
 | Afirmação | Marca | O que entra |
 |---|---|---|
 | §04: 8 camadas (Descoberta, Ferramentas, Contrato, Estado e erros, Controle, Permissões, Backend e MCP, Evals e observabilidade) | confere (estrutura) | aula 1, cada camada com status em 19/10/2026 e dono na formação nova |
 | §04 camada 2: "declarativas, a partir de formulários, e imperativas" | **velho** (rótulo) | declarativa (`toolname`) = **fora da spec**, só no Chrome, experimental em 19/10/2026 (curso 2, aula 6) |
-| §04 camada 1 e §05: `llms.txt` como item a publicar | **velho** como promessa | llms.txt = proposta sem efeito medido em citação (PESQUISA §4.2); decisão = Formação inemaSEO |
+| §04 camada 1 e §05: `llms.txt` como item a publicar | **velho** como promessa | llms.txt = proposta sem efeito medido em citação (PESQUISA §4.2); decisão = Formação ARCKHÉSEO |
 | §04: "1 e 2 na fase Builder; 3 e 4 na Integrator; 5 e 6 na Agent Developer; 7 e 8 na Expert" | **velho** | mapeamento para os 6 cursos novos (aula 1) |
 | §01: "Modelos como o GPT-6 Astra abrem páginas…" | **velho** (nome de modelo) | sem nome de modelo; "o agente que você usa" |
 | §01: "O padrão está nascendo agora… atrás de Origin Trial" | confere em parte | WebMCP **não** é padrão: rascunho de CG; origin trial Chrome 149–156, Chrome Status "Proposed" (lido no JSON público em 19/10/2026) |
@@ -55,19 +55,19 @@ O curso antigo (`webmcp-5-expert`, commit c1ee007, 05/10/2026) tem 4 módulos pu
 ### constituicao-agentes (`modelo/constituicao-modelo.md` §5, commit 0936e21)
 | Afirmação | Marca | Uso |
 |---|---|---|
-| Níveis de autonomia 3 faz sozinho · 2 faz e avisa · 1 propõe e espera · 0 não toca | confere (modelo do INEMA) | aula 7: campo `nivel` do `governanca.json`; ação com consequência ≤ 1 |
+| Níveis de autonomia 3 faz sozinho · 2 faz e avisa · 1 propõe e espera · 0 não toca | confere (modelo do ARCKHÉ) | aula 7: campo `nivel` do `governanca.json`; ação com consequência ≤ 1 |
 
 ### webmcp-readiness (`test/`, 9ae7d73)
 | Afirmação | Marca | Uso |
 |---|---|---|
-| `static-webmcp.test.mjs` descobre `document.modelContext.registerTool` em bundle e preserva as 4 anotações atuais | confere | aula 4 cita como exemplo de teste congelado de terceiros; a nota/pesos ficam na inemaSEO |
+| `static-webmcp.test.mjs` descobre `document.modelContext.registerTool` em bundle e preserva as 4 anotações atuais | confere | aula 4 cita como exemplo de teste congelado de terceiros; a nota/pesos ficam na ARCKHÉSEO |
 
 ### PESQUISA §4 (protocolos vizinhos) — o que entra
 | Item | Marca | Uso |
 |---|---|---|
 | NLWeb: instância = servidor MCP, método `ask`, Schema.org | confere [FATO no README] | aula 5 |
 | NLWeb: adoção | **sem confirmação** | fora ("sem contagem pública") |
-| llms.txt: proposta 03/09/2024, modificada 10/08/2026 | confere | aula 5 (mapa) + link inemaSEO |
+| llms.txt: proposta 03/09/2024, modificada 10/08/2026 | confere | aula 5 (mapa) + link ARCKHÉSEO |
 | llms.txt: ~10% de adoção e nenhuma correlação com citações (SE Ranking) | [2ª] | "relatado pela SE Ranking, não confirmado em 19/10/2026" |
 | A2A na Linux Foundation, 150+ organizações (09/04/2026) | confere | aula 5 |
 | A2A "v1.0 com agent cards assinados" | **sem confirmação** | fora |
@@ -84,7 +84,7 @@ Versão do Chrome que removeu o alias `navigator`; data da posição do WebKit; 
 ### Chamadas de modelo e API
 Nenhuma. O kit lê três páginas públicas sem chave (spec do CG, JSON público do Chrome Status, página de versionamento do MCP) só na aula 6. Imagens: o Codex estava sem crédito em 19/10/2026 (30 tentativas); usado o flux2-klein local (reserva prevista no BRIEF) e o título da capa composto com Pillow.
 
-Baseline dos repos de fonte (não alterados), 19/10/2026: webmcp-1-formacao eb037fb · webmcp-2-builder 676c46e · webmcp-3-integrator 1c81fe8 · webmcp-4-agent-developer f4d8c69 · webmcp-5-expert c1ee007 · webmcp-readiness 9ae7d73 · constituicao-agentes 0936e21 · inemaeventos c9b36eb.
+Baseline dos repos de fonte (não alterados), 19/10/2026: webmcp-1-formacao eb037fb · webmcp-2-builder 676c46e · webmcp-3-integrator 1c81fe8 · webmcp-4-agent-developer f4d8c69 · webmcp-5-expert c1ee007 · webmcp-readiness 9ae7d73 · constituicao-agentes 0936e21 · ARCKHÉeventos c9b36eb.
 
 ## Kit (`kit/`)
 Versões exatas (19/10/2026): `playwright` 1.64.0, `@mcp-b/webmcp-polyfill` 6.0.3, `@modelcontextprotocol/server` e `client` 2.3.1, `zod` 4.6.7. A página e o servidor importam a **mesma** regra (`pagina/oficinas.mjs`, a agenda de oficinas do curso 2). `lib/navegador.mjs` e `scripts/copiar-polyfill.mjs` copiados do piloto. Cliente MCP no mesmo processo (`handler.fetch`, sem porta). Ensaios de erro comum numa cópia descartável (`scripts/copia.sh` → `${TMPDIR:-/tmp}/ensaio-webmcp-expert/<aula>`).
