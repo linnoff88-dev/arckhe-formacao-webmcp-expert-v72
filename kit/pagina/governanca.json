@@ -6,7 +6,7 @@
     "3": "faz sozinho e registra",
     "2": "faz e avisa o responsável",
     "1": "propõe e espera a pessoa aprovar",
-    "0": "não toca: encaminha para uma pessoa"
+    "0": "nêo toca: encaminha para uma pessoa"
   },
   "ferramentas": [
     { "nome": "buscar_oficinas", "dono": "time do site", "nivel": 3, "aprovada_em": "2026-10-19", "estado": "ativa", "superficies": ["webmcp", "mcp"] },

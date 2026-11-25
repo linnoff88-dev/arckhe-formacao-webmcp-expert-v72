@@ -2,11 +2,11 @@
   "slug": "bateria",
   "num": 4,
   "menu": "Bateria",
-  "titulo": "Bateria congelada das suas ferramentas e regressão quando a spec muda",
+  "titulo": "Bateria congelada das suas ferramentas e regressêo quando a spec muda",
   "titulo_curto": "Bateria congelada",
   "minutos": 18,
-  "lead": "Quando o código ou a spec mudam, o site com WebMCP falha em silêncio: a detecção não acha a API, cai no formulário e ninguém vê. Só uma bateria pega. Nesta aula você congela o contrato e os casos das ferramentas, roda nos quatro modos e vê a bateria pegar o nome antigo da API.",
-  "objetivo": "congelar contrato e casos das suas ferramentas, rodar nos quatro modos e ver a bateria pegar a regressão do nome antigo da API.",
+  "lead": "Quando o código ou a spec mudam, o site com WebMCP falha em silêncio: a detecçêo nêo acha a API, cai no formulário e ninguém vê. Só uma bateria pega. Nesta aula você congela o contrato e os casos das ferramentas, roda nos quatro modos e vê a bateria pegar o nome antigo da API.",
+  "objetivo": "congelar contrato e casos das suas ferramentas, rodar nos quatro modos e ver a bateria pegar a regressêo do nome antigo da API.",
   "competencias": [
     "congelar-contrato-e-casos",
     "rodar-bateria-em-quatro-modos",
@@ -23,7 +23,7 @@
     },
     {
       "icone": "x",
-      "t": "A regressão silenciosa do nome antigo"
+      "t": "A regressêo silenciosa do nome antigo"
     },
     {
       "icone": "portao",
@@ -47,7 +47,7 @@
           "icone": "lista",
           "titulo": "Casos",
           "sub": "entrada → esperado",
-          "detalhe": "bateria/casos.json: seis casos (buscar, entrada inválida, recusa, confirmação, sem vaga, comentários) com o resultado esperado e a resposta da pessoa."
+          "detalhe": "bateria/casos.json: seis casos (buscar, entrada inválida, recusa, confirmaçêo, sem vaga, comentários) com o resultado esperado e a resposta da pessoa."
         },
         {
           "icone": "cadeado",
@@ -66,10 +66,10 @@
           "icone": "check",
           "titulo": "Veredito",
           "sub": "N/N",
-          "detalhe": "Uma linha por verificação e BATERIA: ok/total. Saída 0 só se todas passarem."
+          "detalhe": "Uma linha por verificaçêo e BATERIA: ok/total. Saída 0 só se todas passarem."
         }
       ],
-      "legenda": "A bateria do curso 2 testa a página; esta testa página e servidor contra um contrato que não muda sem decisão."
+      "legenda": "A bateria do curso 2 testa a página; esta testa página e servidor contra um contrato que nêo muda sem decisêo."
     },
     {
       "tipo": "passos",
@@ -80,7 +80,7 @@
           "titulo": "Congelada",
           "sub": "quem mexe decide",
           "texto": [
-            "O esperado não muda para o teste passar. Mudou a spec ou a regra? Recongele e explique no commit.",
+            "O esperado nêo muda para o teste passar. Mudou a spec ou a regra? Recongele e explique no commit.",
             "O hash torna a mudança visível: ninguém altera casos.json sem a bateria recusar."
           ]
         },
@@ -134,20 +134,20 @@
           },
           {
             "rot": "Erro comum: mudar o esperado",
-            "html": "<pre>BATERIA RECUSADA: casos.json ou contrato.json mudou depois de congelado.\nSe o esperado mudou de verdade (spec nova, regra nova), rode --recongelar e explique no commit.\nsaída: 2</pre><p>Alguém trocou \"reservas\": 0 por 1 no caso c3 para \"o teste passar\". A bateria nem roda: o hash não bate com bateria/CONGELADA e a saída é 2.</p>"
+            "html": "<pre>BATERIA RECUSADA: casos.json ou contrato.json mudou depois de congelado.\nSe o esperado mudou de verdade (spec nova, regra nova), rode --recongelar e explique no commit.\nsaída: 2</pre><p>Alguém trocou \"reservas\": 0 por 1 no caso c3 para \"o teste passar\". A bateria nem roda: o hash nêo bate com bateria/CONGELADA e a saída é 2.</p>"
           }
         ]
       }
     },
     {
       "tipo": "codigo",
-      "titulo": "A regressão silenciosa: o nome antigo",
+      "titulo": "A regressêo silenciosa: o nome antigo",
       "sub": "navigator.modelContext é o nome antigo (antes do PR #177, aceito em 19/05/2026). Uma cópia da página com ele: o site continua funcionando, e só a bateria percebe.",
       "blocos": [
         {
           "rot": "Terminal · página com o nome antigo",
           "icone": "x",
-          "conteudo": "cd ~/projetos/formacao-webmcp-expert-v72/kit\nE=$(bash scripts/copia.sh a4)\n# a regressão: alguém cola um exemplo antigo que usa o nome de antes de 19/05/2026\nsed -i 's/const mc = document.modelContext; /const mc = navigator.modelContext; /' $E/pagina/ferramentas.mjs\ncd $E && node scripts/bateria.mjs sem nativo | grep -E \"FALHA|ok    \\[sem\\]|BATERIA\"; echo \"saída: ${PIPESTATUS[0]}\""
+          "conteudo": "cd ~/projetos/formacao-webmcp-expert-v72/kit\nE=$(bash scripts/copia.sh a4)\n# a regressêo: alguém cola um exemplo antigo que usa o nome de antes de 19/05/2026\nsed -i 's/const mc = document.modelContext; /const mc = navigator.modelContext; /' $E/pagina/ferramentas.mjs\ncd $E && node scripts/bateria.mjs sem nativo | grep -E \"FALHA|ok    \\[sem\\]|BATERIA\"; echo \"saída: ${PIPESTATUS[0]}\""
         }
       ],
       "saida": {
@@ -155,7 +155,7 @@
         "abas": [
           {
             "rot": "Saída capturada (19/10/2026)",
-            "html": "<pre>ok    [sem] fallback: página sem WebMCP e sem erro de JavaScript · sem\nok    [sem] fallback: a pessoa reserva pelo formulário\nFALHA [nativo] contrato: 4 ferramentas com as anotações congeladas · 0 registradas\nFALHA [nativo] c1 buscar_oficinas · ferramenta ausente\nFALHA [nativo] c2 buscar_oficinas · ferramenta ausente\nFALHA [nativo] c3 reservar_vaga · ferramenta ausente\nFALHA [nativo] c4 reservar_vaga · ferramenta ausente\nFALHA [nativo] c5 reservar_vaga · ferramenta ausente\nFALHA [nativo] c6 listar_comentarios · ferramenta ausente\nBATERIA: 3/10 ok\nsaída: 1</pre><p>O modo sem passa: a pessoa reserva normalmente. No nativo, a detecção não acha navigator.modelContext no Chromium 156, a página cai no fallback e as quatro ferramentas somem. Nenhum erro de JavaScript: sem a bateria, ninguém veria.</p>"
+            "html": "<pre>ok    [sem] fallback: página sem WebMCP e sem erro de JavaScript · sem\nok    [sem] fallback: a pessoa reserva pelo formulário\nFALHA [nativo] contrato: 4 ferramentas com as anotações congeladas · 0 registradas\nFALHA [nativo] c1 buscar_oficinas · ferramenta ausente\nFALHA [nativo] c2 buscar_oficinas · ferramenta ausente\nFALHA [nativo] c3 reservar_vaga · ferramenta ausente\nFALHA [nativo] c4 reservar_vaga · ferramenta ausente\nFALHA [nativo] c5 reservar_vaga · ferramenta ausente\nFALHA [nativo] c6 listar_comentarios · ferramenta ausente\nBATERIA: 3/10 ok\nsaída: 1</pre><p>O modo sem passa: a pessoa reserva normalmente. No nativo, a detecçêo nêo acha navigator.modelContext no Chromium 156, a página cai no fallback e as quatro ferramentas somem. Nenhum erro de JavaScript: sem a bateria, ninguém veria.</p>"
           }
         ]
       }
@@ -175,7 +175,7 @@
     {
       "tipo": "pratica",
       "titulo": "Prática",
-      "sub": "A bateria verde, a regressão pega e um caso seu. Cada exercício termina num pronto quando.",
+      "sub": "A bateria verde, a regressêo pega e um caso seu. Cada exercício termina num pronto quando.",
       "exercicios": [
         {
           "id": "e1",
@@ -210,7 +210,7 @@
     {
       "tipo": "quiz",
       "titulo": "Teste da aula",
-      "sub": "A explicação aparece depois da resposta.",
+      "sub": "A explicaçêo aparece depois da resposta.",
       "perguntas": [
         {
           "p": "A página usa navigator.modelContext. O que o visitante vê no Chromium 156?",
@@ -221,35 +221,35 @@
             "As ferramentas funcionando, porque o nome antigo virou um apelido do novo."
           ],
           "certa": 1,
-          "explica": "A detecção não acha a API e a página cai no fallback: nada quebra na tela. É uma regressão silenciosa: só a bateria (contrato com 0 registradas) mostra.",
+          "explica": "A detecçêo nêo acha a API e a página cai no fallback: nada quebra na tela. É uma regressêo silenciosa: só a bateria (contrato com 0 registradas) mostra.",
           "ref": "codigo"
         },
         {
           "p": "Para que serve o arquivo bateria/CONGELADA?",
           "opcoes": [
             "Guardar o resultado da última rodada para comparar os tempos de resposta.",
-            "Listar as ferramentas que o agente não pode chamar.",
+            "Listar as ferramentas que o agente nêo pode chamar.",
             "Impedir que o esperado mude em silêncio para o teste passar.",
-            "Registrar a versão do Chromium usada na captura."
+            "Registrar a versêo do Chromium usada na captura."
           ],
           "certa": 2,
-          "explica": "O sha256 de casos.json e contrato.json. Mudou o esperado sem --recongelar → BATERIA RECUSADA (saída 2). Recongelar é uma decisão com motivo no commit.",
+          "explica": "O sha256 de casos.json e contrato.json. Mudou o esperado sem --recongelar → BATERIA RECUSADA (saída 2). Recongelar é uma decisêo com motivo no commit.",
           "ref": "diagrama"
         },
         {
           "p": "Por que a bateria roda o modo sem antes dos outros?",
           "opcoes": [
-            "Porque a maioria dos visitantes não tem a API, e o formulário tem de funcionar.",
+            "Porque a maioria dos visitantes nêo tem a API, e o formulário tem de funcionar.",
             "Porque o polyfill precisa do modo sem para carregar.",
             "Porque o Chromium só aceita a flag de teste depois de uma rodada sem ela ligada.",
             "Porque o servidor MCP só sobe quando a página está sem API."
           ],
           "certa": 0,
-          "explica": "WebMCP é rascunho: sem origin trial ou flag, o visitante não tem a API. O fallback é o caminho principal, e a bateria prova isso primeiro.",
+          "explica": "WebMCP é rascunho: sem origin trial ou flag, o visitante nêo tem a API. O fallback é o caminho principal, e a bateria prova isso primeiro.",
           "ref": "passos"
         },
         {
-          "p": "A spec mudou e a anotação esperada de uma ferramenta passou a ser outra. O certo é:",
+          "p": "A spec mudou e a anotaçêo esperada de uma ferramenta passou a ser outra. O certo é:",
           "opcoes": [
             "Apagar o caso da bateria até o Chrome estabilizar a API.",
             "Desligar a bateria no modo nativo e manter só o polyfill.",
@@ -257,7 +257,7 @@
             "Ler a mudança, ajustar o código, recongelar com motivo no commit."
           ],
           "certa": 3,
-          "explica": "O esperado muda quando a fonte muda, com decisão registrada. Editar sem recongelar é recusado; apagar caso ou modo esconde exatamente o que a bateria existe para mostrar.",
+          "explica": "O esperado muda quando a fonte muda, com decisêo registrada. Editar sem recongelar é recusado; apagar caso ou modo esconde exatamente o que a bateria existe para mostrar.",
           "ref": "passos"
         }
       ]
@@ -268,7 +268,7 @@
       "itens": [
         {
           "t": "Congelada",
-          "texto": "Contrato e casos com hash: o esperado só muda com decisão."
+          "texto": "Contrato e casos com hash: o esperado só muda com decisêo."
         },
         {
           "t": "Quatro modos",
@@ -276,7 +276,7 @@
         },
         {
           "t": "Silêncio",
-          "texto": "Nome antigo da API não quebra a tela; a bateria é o que vê."
+          "texto": "Nome antigo da API nêo quebra a tela; a bateria é o que vê."
         }
       ]
     },

@@ -147,7 +147,7 @@
         {
           "rot": "Terminal · page with the old name",
           "icone": "x",
-          "conteudo": "cd ~/projetos/formacao-webmcp-expert-v72/kit\nE=$(bash scripts/copia.sh a4)\n# a regressão: alguém cola um exemplo antigo que usa o nome de antes de 19/05/2026\nsed -i 's/const mc = document.modelContext; /const mc = navigator.modelContext; /' $E/pagina/ferramentas.mjs\ncd $E && node scripts/bateria.mjs sem nativo | grep -E \"FALHA|ok    \\[sem\\]|BATERIA\"; echo \"saída: ${PIPESTATUS[0]}\""
+          "conteudo": "cd ~/projetos/formacao-webmcp-expert-v72/kit\nE=$(bash scripts/copia.sh a4)\n# a regressêo: alguém cola um exemplo antigo que usa o nome de antes de 19/05/2026\nsed -i 's/const mc = document.modelContext; /const mc = navigator.modelContext; /' $E/pagina/ferramentas.mjs\ncd $E && node scripts/bateria.mjs sem nativo | grep -E \"FALHA|ok    \\[sem\\]|BATERIA\"; echo \"saída: ${PIPESTATUS[0]}\""
         }
       ],
       "saida": {

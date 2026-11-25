@@ -2,11 +2,11 @@
   "slug": "superficies",
   "num": 2,
   "menu": "Superfícies",
-  "titulo": "Uma ação, três superfícies: HTML, WebMCP na página e MCP no servidor",
-  "titulo_curto": "Uma ação, três superfícies",
+  "titulo": "Uma açêo, três superfícies: HTML, WebMCP na página e MCP no servidor",
+  "titulo_curto": "Uma açêo, três superfícies",
   "minutos": 18,
   "lead": "A mesma reserva pode chegar pela pessoa no formulário, por um agente dentro do navegador (WebMCP) ou por um agente fora dele (MCP). Se cada caminho tiver a sua cópia da regra, elas divergem. Nesta aula a regra mora num arquivo só, e um script prova que as três superfícies respondem igual e pedem a pessoa.",
-  "objetivo": "servir a mesma ação pela tela, pelo WebMCP e pelo MCP com uma regra só, e provar que as três respondem igual e pedem a pessoa.",
+  "objetivo": "servir a mesma açêo pela tela, pelo WebMCP e pelo MCP com uma regra só, e provar que as três respondem igual e pedem a pessoa.",
   "competencias": [
     "servir-uma-regra-em-tres-superficies",
     "decidir-onde-a-ferramenta-mora",
@@ -27,7 +27,7 @@
     },
     {
       "icone": "x",
-      "t": "O erro de copiar a regra à mão no servidor"
+      "t": "O erro de copiar a regra à mêo no servidor"
     }
   ],
   "hero_alt": "Monitor com formulário, notebook com navegador e um pequeno servidor sem marca, os três ligados por cabos ao mesmo hub metálico.",
@@ -41,19 +41,19 @@
           "icone": "usuario",
           "titulo": "Pessoa",
           "sub": "formulário",
-          "detalhe": "O caminho que sempre existe. Funciona sem WebMCP e sem agente; a confirmação é o painel Confirmar da página."
+          "detalhe": "O caminho que sempre existe. Funciona sem WebMCP e sem agente; a confirmaçêo é o painel Confirmar da página."
         },
         {
           "icone": "chip",
           "titulo": "Na página",
           "sub": "WebMCP",
-          "detalhe": "Agente dentro do navegador chama a ferramenta registrada com document.modelContext (rascunho de 16/10/2026). Vê o que a pessoa vê e usa a mesma tela de confirmação."
+          "detalhe": "Agente dentro do navegador chama a ferramenta registrada com document.modelContext (rascunho de 16/10/2026). Vê o que a pessoa vê e usa a mesma tela de confirmaçêo."
         },
         {
           "icone": "robo",
           "titulo": "Fora dela",
           "sub": "MCP",
-          "detalhe": "Agente fora do navegador (o da sua assinatura, por exemplo) chama o servidor MCP. A confirmação vai ao usuário pelo cliente: MRTR, revisão 2026-07-28."
+          "detalhe": "Agente fora do navegador (o da sua assinatura, por exemplo) chama o servidor MCP. A confirmaçêo vai ao usuário pelo cliente: MRTR, revisêo 2026-07-28."
         },
         {
           "icone": "arquivo",
@@ -69,19 +69,19 @@
           "detalhe": "superficies.mjs faz a mesma busca nas três portas e compara; depois reserva pelas três e confere que todas esperaram a pessoa."
         }
       ],
-      "legenda": "Em produção a regra e o estado ficam no backend; no kit, a regra é o mesmo arquivo e cada superfície tem a sua memória."
+      "legenda": "Em produçêo a regra e o estado ficam no backend; no kit, a regra é o mesmo arquivo e cada superfície tem a sua memória."
     },
     {
       "tipo": "passos",
       "titulo": "Onde cada ferramenta mora",
-      "sub": "Não é tudo nas três. Decida pela pergunta certa.",
+      "sub": "Nêo é tudo nas três. Decida pela pergunta certa.",
       "passos": [
         {
           "titulo": "Tela",
           "sub": "sempre",
           "texto": [
-            "Toda ação que a pessoa faz continua no HTML, acessível e rotulado.",
-            "É o fallback de tudo: sem ele, desligar uma ferramenta (aula 7) tira a ação do ar."
+            "Toda açêo que a pessoa faz continua no HTML, acessível e rotulado.",
+            "É o fallback de tudo: sem ele, desligar uma ferramenta (aula 7) tira a açêo do ar."
           ]
         },
         {
@@ -89,23 +89,23 @@
           "sub": "estado da tela",
           "texto": [
             "Quando o agente precisa do que está na página: filtro aberto, item na tela, a pessoa ali para confirmar.",
-            "Só existe com a API (origin trial ou flag); detecção e fallback sempre."
+            "Só existe com a API (origin trial ou flag); detecçêo e fallback sempre."
           ]
         },
         {
           "titulo": "MCP",
           "sub": "sem navegador",
           "texto": [
-            "Quando o agente trabalha fora do navegador: assistente no terminal, automação, outro serviço.",
-            "Autorização real (OAuth, escopo) é do servidor: curso 1, aula 6."
+            "Quando o agente trabalha fora do navegador: assistente no terminal, automaçêo, outro serviço.",
+            "Autorizaçêo real (OAuth, escopo) é do servidor: curso 1, aula 6."
           ]
         },
         {
           "titulo": "Backend",
           "sub": "a verdade",
           "texto": [
-            "Regra, estado e autorização ficam no backend, nunca só na página.",
-            "As três superfícies são portas finas que chamam a mesma regra."
+            "Regra, estado e autorizaçêo ficam no backend, nunca só na página.",
+            "As três superfícies sêo portas finas que chamam a mesma regra."
           ],
           "exemplo": {
             "rot": "Teste rápido",
@@ -130,7 +130,7 @@
         "abas": [
           {
             "rot": "Saída capturada (19/10/2026)",
-            "html": "<pre>added 18 packages in 799ms\nsaída: 0</pre><p>O postinstall copia o polyfill para pagina/vendor/, só para o ensaio. Se o Chromium já estiver baixado, o install não imprime nada.</p>"
+            "html": "<pre>added 18 packages in 799ms\nsaída: 0</pre><p>O postinstall copia o polyfill para pagina/vendor/, só para o ensaio. Se o Chromium já estiver baixado, o install nêo imprime nada.</p>"
           }
         ]
       }
@@ -153,7 +153,7 @@
         {
           "rot": "Trecho · kit/servidor/mcp.mjs",
           "icone": "arquivo",
-          "conteudo": "// O estado do serviço fica FORA da fábrica: o protocolo não guarda sessão, o seu serviço guarda o dado.\nexport const agenda = criarAgenda();"
+          "conteudo": "// O estado do serviço fica FORA da fábrica: o protocolo nêo guarda sessêo, o seu serviço guarda o dado.\nexport const agenda = criarAgenda();"
         }
       ]
     },
@@ -176,8 +176,8 @@
             "html": "<pre>== Chromium 156.0.8078.4 (Playwright) · modo: nativo · MCP 2026-07-28 (SDK 2.3.1)\nbuscar_oficinas {\"tema\":\"html\",\"apenasComVaga\":true}\n  html   → of-101\n  webmcp → of-101\n  mcp    → of-101\nreservar_vaga of-101\n  html   → painel Confirmar na página → reservado\n  webmcp → consequentialHint + Confirmar na página → reservado\n  mcp    → MRTR: o cliente perguntou \"Reservar \"HTML semântico na prática\" (2026-11-04) para Duda?\" → reservado\nSUPERFÍCIES: 3/3 iguais na busca · 3/3 reservas esperaram a pessoa\nsaída: 0</pre><p>No MCP, a 1ª volta da chamada devolve input_required; o cliente pergunta ao usuário e repete a chamada (MRTR). O texto da pergunta vem do servidor.</p>"
           },
           {
-            "rot": "Erro comum: regra copiada à mão",
-            "html": "<pre>  html   → of-101\n  webmcp → of-101\n  mcp    → of-101,of-102\nSUPERFÍCIES: 2/3 iguais na busca · 3/3 reservas esperaram a pessoa\nsaída: 1</pre><p>Alguém reescreveu o filtro no servidor \"para não depender da página\" e esqueceu o apenasComVaga. O MCP passa a oferecer of-102, que não tem vaga. A prova pega e sai com 1.</p>"
+            "rot": "Erro comum: regra copiada à mêo",
+            "html": "<pre>  html   → of-101\n  webmcp → of-101\n  mcp    → of-101,of-102\nSUPERFÍCIES: 2/3 iguais na busca · 3/3 reservas esperaram a pessoa\nsaída: 1</pre><p>Alguém reescreveu o filtro no servidor \"para nêo depender da página\" e esqueceu o apenasComVaga. O MCP passa a oferecer of-102, que nêo tem vaga. A prova pega e sai com 1.</p>"
           }
         ]
       }
@@ -185,12 +185,12 @@
     {
       "tipo": "codigo",
       "titulo": "O ensaio da regra duplicada",
-      "sub": "Numa cópia descartável do kit (scripts/copia.sh): o kit não muda.",
+      "sub": "Numa cópia descartável do kit (scripts/copia.sh): o kit nêo muda.",
       "blocos": [
         {
           "rot": "Terminal · regra copiada no servidor",
           "icone": "x",
-          "conteudo": "cd ~/projetos/formacao-webmcp-expert-v72/kit\nE=$(bash scripts/copia.sh a2)\n# o erro comum: copiar a regra à mão no servidor (e esquecer o filtro de vaga)\nsed -i 's/const oficinas = agenda.buscar(input);/const oficinas = agenda.buscar({}).filter(o => !input.tema || o.tema === input.tema);/' $E/servidor/mcp.mjs\ncd $E && node scripts/superficies.mjs nativo | grep -E \"→ of|SUPERF\"; echo \"saída: ${PIPESTATUS[0]}\""
+          "conteudo": "cd ~/projetos/formacao-webmcp-expert-v72/kit\nE=$(bash scripts/copia.sh a2)\n# o erro comum: copiar a regra à mêo no servidor (e esquecer o filtro de vaga)\nsed -i 's/const oficinas = agenda.buscar(input);/const oficinas = agenda.buscar({}).filter(o => !input.tema || o.tema === input.tema);/' $E/servidor/mcp.mjs\ncd $E && node scripts/superficies.mjs nativo | grep -E \"→ of|SUPERF\"; echo \"saída: ${PIPESTATUS[0]}\""
         }
       ]
     },
@@ -217,49 +217,49 @@
           "id": "e3",
           "titulo": "E3 · Ver a divergência",
           "min": "5 min",
-          "texto": "Rode o ensaio da regra copiada à mão no servidor.",
+          "texto": "Rode o ensaio da regra copiada à mêo no servidor.",
           "pronto": "O bloco imprime <code>mcp    → of-101,of-102</code>, <code>SUPERFÍCIES: 2/3 iguais na busca</code> e <code>saída: 1</code>."
         },
         {
           "id": "e4",
           "titulo": "E4 · As portas do seu site",
           "min": "15 min",
-          "texto": "Escolha uma ação do seu site e escreva onde mora a regra e por quais portas ela sai (tela, WebMCP, MCP), com o jeito de pedir a pessoa em cada uma.",
-          "pronto": "O arquivo superficies-[seu site].md tem a ação, o caminho do arquivo da regra (um só) e uma linha por porta com a confirmação."
+          "texto": "Escolha uma açêo do seu site e escreva onde mora a regra e por quais portas ela sai (tela, WebMCP, MCP), com o jeito de pedir a pessoa em cada uma.",
+          "pronto": "O arquivo superficies-[seu site].md tem a açêo, o caminho do arquivo da regra (um só) e uma linha por porta com a confirmaçêo."
         }
       ]
     },
     {
       "tipo": "quiz",
       "titulo": "Teste da aula",
-      "sub": "A explicação aparece depois da resposta.",
+      "sub": "A explicaçêo aparece depois da resposta.",
       "perguntas": [
         {
           "p": "Por que o servidor MCP do kit importa ../pagina/oficinas.mjs em vez de ter o próprio filtro?",
           "opcoes": [
             "Porque o SDK do MCP exige que a regra fique dentro da pasta da página.",
-            "Porque assim a regra muda num lugar só e as portas não divergem.",
-            "Porque o servidor MCP não consegue validar entradas sozinho.",
+            "Porque assim a regra muda num lugar só e as portas nêo divergem.",
+            "Porque o servidor MCP nêo consegue validar entradas sozinho.",
             "Porque o WebMCP chama o servidor MCP por baixo dos panos."
           ],
           "certa": 1,
-          "explica": "Uma regra, várias portas. O ensaio mostra o contrário: a cópia à mão esqueceu um filtro e o MCP passou a oferecer oficina sem vaga. O WebMCP não chama o MCP: são superfícies independentes.",
+          "explica": "Uma regra, várias portas. O ensaio mostra o contrário: a cópia à mêo esqueceu um filtro e o MCP passou a oferecer oficina sem vaga. O WebMCP nêo chama o MCP: sêo superfícies independentes.",
           "ref": "codigo"
         },
         {
-          "p": "Como a reserva pelo MCP pede a pessoa na revisão 2026-07-28?",
+          "p": "Como a reserva pelo MCP pede a pessoa na revisêo 2026-07-28?",
           "opcoes": [
             "O servidor abre uma janela no navegador do usuário.",
-            "O servidor manda um pedido de elicitation numa sessão aberta com o cliente.",
+            "O servidor manda um pedido de elicitation numa sessêo aberta com o cliente.",
             "A 1ª volta devolve input_required, o cliente pergunta e repete.",
-            "Não pede: a anotação readOnlyHint false já basta."
+            "Nêo pede: a anotaçêo readOnlyHint false já basta."
           ],
           "certa": 2,
-          "explica": "MRTR: a ferramenta devolve input_required com o pedido; o cliente pergunta ao usuário e repete a chamada com a resposta. Requisições iniciadas pelo servidor e sessão saíram na 2026-07-28.",
+          "explica": "MRTR: a ferramenta devolve input_required com o pedido; o cliente pergunta ao usuário e repete a chamada com a resposta. Requisições iniciadas pelo servidor e sessêo saíram na 2026-07-28.",
           "ref": "codigo"
         },
         {
-          "p": "Qual ação NÃO deve sair só pelo WebMCP?",
+          "p": "Qual açêo NêO deve sair só pelo WebMCP?",
           "opcoes": [
             "Reservar uma vaga, que também precisa existir no formulário.",
             "Filtrar a lista de oficinas que já está aberta na tela da pessoa.",
@@ -267,19 +267,19 @@
             "Mostrar ao agente as reservas feitas nesta visita."
           ],
           "certa": 0,
-          "explica": "Toda ação da pessoa continua no HTML: é o fallback quando não há WebMCP ou quando a ferramenta é desligada. As outras três dependem do estado da tela, o caso típico do WebMCP.",
+          "explica": "Toda açêo da pessoa continua no HTML: é o fallback quando nêo há WebMCP ou quando a ferramenta é desligada. As outras três dependem do estado da tela, o caso típico do WebMCP.",
           "ref": "passos"
         },
         {
-          "p": "superficies.mjs deu 3/3 na busca. O que ainda NÃO está provado?",
+          "p": "superficies.mjs deu 3/3 na busca. O que ainda NêO está provado?",
           "opcoes": [
             "Que a página e o servidor usam a mesma regra de filtro.",
             "Que a reserva por qualquer porta espera a pessoa dizer sim.",
             "Que o formulário funciona com o mesmo filtro do agente.",
-            "Que a autorização do servidor bloqueia quem não tem escopo."
+            "Que a autorizaçêo do servidor bloqueia quem nêo tem escopo."
           ],
           "certa": 3,
-          "explica": "O script prova equivalência e confirmação. Autorização (OAuth, escopo mínimo) é do servidor e se testa no curso 1, aula 6, e no curso 4.",
+          "explica": "O script prova equivalência e confirmaçêo. Autorizaçêo (OAuth, escopo mínimo) é do servidor e se testa no curso 1, aula 6, e no curso 4.",
           "ref": "diagrama"
         }
       ]
@@ -294,7 +294,7 @@
         },
         {
           "t": "Regra",
-          "texto": "Um arquivo, importado pelas duas pontas; cópia à mão diverge."
+          "texto": "Um arquivo, importado pelas duas pontas; cópia à mêo diverge."
         },
         {
           "t": "Pessoa",
