@@ -20,7 +20,7 @@ const acha = (re, filtro = () => true) => arquivos.filter(p => !/ruim/.test(p)).
 const nome = p => p ? relative(raiz, p) : '';
 
 const CAMADAS = [
-  ['Descoberta', 'estável (robots, sitemap); llms.txt sem efeito medido', 'Formação inemaSEO', () => arquivos.find(p => /(^|\/)(robots\.txt|sitemap\.xml)$/.test(p))],
+  ['Descoberta', 'estável (robots, sitemap); llms.txt sem efeito medido', 'Formação ARCKHÉSEO', () => arquivos.find(p => /(^|\/)(robots\.txt|sitemap\.xml)$/.test(p))],
   ['Ferramentas', 'rascunho CG de 16/10/2026 (document.modelContext)', 'curso 2', () => acha(/document\.modelContext/, p => /registerTool/.test(ler(p)))],
   ['Contrato', 'estável como prática (nome, descrição, JSON Schema)', 'cursos 1 e 2', () => acha(/inputSchema[\s\S]{0,400}description|description[\s\S]{0,400}inputSchema/)],
   ['Estado e erros', 'estável como prática (erro de regra volta como dado)', 'curso 2', () => acha(/\{\s*erro\s*:|isError\s*:\s*true/)],

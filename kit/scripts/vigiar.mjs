@@ -8,7 +8,7 @@ import { versaoAnunciada } from '../lib/mcp.mjs';
 const arg = (n, padrao) => { const i = process.argv.indexOf(n); return i > 0 ? process.argv[i + 1] : padrao; };
 const arqBase = arg('--base', 'vigia/base.json');
 const MESES = { January: '01', February: '02', March: '03', April: '04', May: '05', June: '06', July: '07', August: '08', September: '09', October: '10', November: '11', December: '12' };
-const texto = async url => { const r = await fetch(url, { headers: { 'User-Agent': 'Mozilla/5.0 (vigia do kit INEMA)' } }); if (!r.ok) throw new Error(`${r.status} em ${url}`); return r.text(); };
+const texto = async url => { const r = await fetch(url, { headers: { 'User-Agent': 'Mozilla/5.0 (vigia do kit ARCKHÉ)' } }); if (!r.ok) throw new Error(`${r.status} em ${url}`); return r.text(); };
 
 async function observar() {
   const spec = (await texto('https://webmachinelearning.github.io/webmcp/')).replace(/<[^>]+>/g, '').replace(/\s+/g, ' ');
