@@ -134,7 +134,7 @@
         {
           "rot": "Terminal · the kit's catalog and a bad catalog",
           "icone": "terminal",
-          "conteudo": "cd ~/projetos/formacao-webmcp-expert-v72/kit\nnode scripts/governanca.mjs; echo \"saída: $?\"\nnode scripts/governanca.mjs governanca/ruim.json | grep -E \"PROBLEMA|GOVERN\"; echo \"saída: ${PIPESTATUS[0]}\""
+          "conteudo": "cd ~/projetos/arckhe-formacao-webmcp-expert-v72/kit\nnode scripts/governanca.mjs; echo \"saída: $?\"\nnode scripts/governanca.mjs governanca/ruim.json | grep -E \"PROBLEMA|GOVERN\"; echo \"saída: ${PIPESTATUS[0]}\""
         }
       ],
       "saida": {
@@ -155,7 +155,7 @@
         {
           "rot": "Terminal · switch off reservar_vaga",
           "icone": "portao",
-          "conteudo": "cd ~/projetos/formacao-webmcp-expert-v72/kit\nnode scripts/desligar.mjs reservar_vaga nativo; echo \"saída: $?\""
+          "conteudo": "cd ~/projetos/arckhe-formacao-webmcp-expert-v72/kit\nnode scripts/desligar.mjs reservar_vaga nativo; echo \"saída: $?\""
         }
       ],
       "saida": {
@@ -280,12 +280,12 @@
         },
         {
           "t": "Course 4: confirmation and exposure in depth",
-          "href": "https://linnoff88-dev.github.io/
+          "href": "https://linnoff88-dev.github.io/arckhe-formacao-webmcp-expert-v72/
           "icone": "cadeado"
         },
         {
           "t": "Course 2, lesson 7: the catalog validator",
-          "href": "https://linnoff88-dev.github.io/
+          "href": "https://linnoff88-dev.github.io/arckhe-formacao-webmcp-expert-v72/
           "icone": "chip"
         }
       ]

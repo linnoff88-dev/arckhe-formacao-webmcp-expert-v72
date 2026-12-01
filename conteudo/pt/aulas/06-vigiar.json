@@ -145,7 +145,7 @@
         {
           "rot": "Terminal · vigia contra a base do kit",
           "icone": "terminal",
-          "conteudo": "cd ~/projetos/formacao-webmcp-expert-v72/kit\nnode scripts/vigiar.mjs; echo \"saída: $?\""
+          "conteudo": "cd ~/projetos/arckhe-formacao-webmcp-expert-v72/kit\nnode scripts/vigiar.mjs; echo \"saída: $?\""
         }
       ],
       "saida": {
@@ -170,7 +170,7 @@
         {
           "rot": "Terminal · base de 24/09/2026",
           "icone": "calendario",
-          "conteudo": "cd ~/projetos/formacao-webmcp-expert-v72/kit\nnode scripts/vigiar.mjs --base vigia/base-curso-antigo.json; echo \"saída: $?\""
+          "conteudo": "cd ~/projetos/arckhe-formacao-webmcp-expert-v72/kit\nnode scripts/vigiar.mjs --base vigia/base-curso-antigo.json; echo \"saída: $?\""
         }
       ]
     },

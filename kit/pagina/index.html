@@ -1,18 +1,47 @@
 <!doctype html>
 <html lang="pt-BR">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Agenda de oficinas (exemplo do curso WebMCP em produçêo)</title>
   <!-- Origin trial do Chrome (149 a 156): cole aqui o token do SEU domínio. Em localhost use a flag. -->
   <!-- <meta http-equiv="origin-trial" content="SEU_TOKEN"> -->
   <style>
-    body { font: 16px/1.5 system-ui, sans-serif; margin: 0 auto; max-width: 46rem; padding: 1rem; background: #0c0c10; color: #eee; }
-    a { color: #FACC15; } fieldset { border: 1px solid #333; border-radius: 8px; }
+    body { font: 16px/1.5 system-ui, sans-serif; margin: 0 auto; max-width: 46rem; padding: 1rem; background: #0a0a14; color: #eee; }
+    a { color: #6C67BD; } fieldset { border: 1px solid #333; border-radius: 8px; }
     label { display: block; margin: .4rem 0 .1rem; } select, input, button { font: inherit; padding: .35rem .5rem; }
     button { cursor: pointer; } li { margin: .25rem 0; } #aviso { color: #aaa; font-size: .9rem; }
-    #confirmar[hidden] { display: none; } #confirmar { border: 2px solid #FACC15; padding: .8rem; border-radius: 8px; margin: 1rem 0; }
-  </style>
+    #confirmar[hidden] { display: none; } #confirmar { border: 2px solid #6C67BD; padding: .8rem; border-radius: 8px; margin: 1rem 0; }
+  
+/* === ARCKHÉ Responsive === */
+@media (max-width: 768px) {
+    body { font-size: 15px; }
+    .wrap, .container, .maxw { padding: 0 1rem; }
+    h1 { font-size: 1.8rem; }
+    h2 { font-size: 1.4rem; }
+    h3 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .nav, .menu { flex-wrap: wrap; }
+    .btn, .cta { width: 100%; text-align: center; }
+    .hero, .banner { padding: 2rem 1rem; }
+    table { display: block; overflow-x: auto; }
+    pre { font-size: 0.8rem; overflow-x: auto; }
+    img, video { max-width: 100%; height: auto; }
+}
+@media (max-width: 480px) {
+    body { font-size: 14px; }
+    h1 { font-size: 1.5rem; }
+    h2 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .btn, .cta { padding: 0.7rem 1rem; }
+}
+@media (min-width: 1200px) {
+    .wrap, .container { max-width: 1100px; margin: 0 auto; }
+}
+/* Viewport meta (se não existir) */
+
+</style>
 </head>
 <body>
   <header>

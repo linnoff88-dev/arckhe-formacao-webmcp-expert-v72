@@ -89,7 +89,7 @@
         {
           "rot": "Terminal · relatório final",
           "icone": "terminal",
-          "conteudo": "cd ~/projetos/formacao-webmcp-expert-v72/kit\nnode scripts/relatorio.mjs; echo \"saída: $?\""
+          "conteudo": "cd ~/projetos/arckhe-formacao-webmcp-expert-v72/kit\nnode scripts/relatorio.mjs; echo \"saída: $?\""
         }
       ],
       "saida": {
@@ -306,27 +306,27 @@
       "links": [
         {
           "t": "Curso 0 · Base: como os agentes usam um site hoje",
-          "href": "https://linnoff88-dev.github.io/
+          "href": "https://linnoff88-dev.github.io/arckhe-formacao-webmcp-expert-v72/
           "icone": "lupa"
         },
         {
           "t": "Curso 1 · Servidor MCP do seu serviço",
-          "href": "https://linnoff88-dev.github.io/
+          "href": "https://linnoff88-dev.github.io/arckhe-formacao-webmcp-expert-v72/
           "icone": "nuvem"
         },
         {
           "t": "Curso 2 · WebMCP no seu site",
-          "href": "https://linnoff88-dev.github.io/
+          "href": "https://linnoff88-dev.github.io/arckhe-formacao-webmcp-expert-v72/
           "icone": "chip"
         },
         {
           "t": "Curso 3 · Agentes de navegador",
-          "href": "https://linnoff88-dev.github.io/
+          "href": "https://linnoff88-dev.github.io/arckhe-formacao-webmcp-expert-v72/
           "icone": "robo"
         },
         {
           "t": "Curso 4 · Segurança entre site e agente",
-          "href": "https://linnoff88-dev.github.io/
+          "href": "https://linnoff88-dev.github.io/arckhe-formacao-webmcp-expert-v72/
           "icone": "cadeado"
         },
         {

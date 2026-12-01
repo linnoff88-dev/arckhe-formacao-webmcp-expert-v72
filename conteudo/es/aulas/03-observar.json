@@ -133,7 +133,7 @@
         {
           "rot": "Terminal · registro de llamadas",
           "icone": "terminal",
-          "conteudo": "cd ~/projetos/formacao-webmcp-expert-v72/kit\nnode scripts/observar.mjs nativo; echo \"saída: $?\"\ntail -1 logs/chamadas.jsonl"
+          "conteudo": "cd ~/projetos/arckhe-formacao-webmcp-expert-v72/kit\nnode scripts/observar.mjs nativo; echo \"saída: $?\"\ntail -1 logs/chamadas.jsonl"
         }
       ],
       "saida": {
@@ -158,7 +158,7 @@
         {
           "rot": "Terminal · log con datos personales",
           "icone": "x",
-          "conteudo": "cd ~/projetos/formacao-webmcp-expert-v72/kit\nE=$(bash scripts/copia.sh a3)\n# o erro comum: registrar a entrada inteira \"para depurar\"\nsed -i 's/campos: Object.keys(input).sort()/entrada: input/' $E/pagina/registro.mjs\ncd $E && node scripts/observar.mjs nativo | grep \"REGISTRO\"; echo \"saída: ${PIPESTATUS[0]}\""
+          "conteudo": "cd ~/projetos/arckhe-formacao-webmcp-expert-v72/kit\nE=$(bash scripts/copia.sh a3)\n# o erro comum: registrar a entrada inteira \"para depurar\"\nsed -i 's/campos: Object.keys(input).sort()/entrada: input/' $E/pagina/registro.mjs\ncd $E && node scripts/observar.mjs nativo | grep \"REGISTRO\"; echo \"saída: ${PIPESTATUS[0]}\""
         }
       ]
     },
@@ -274,7 +274,7 @@
         },
         {
           "t": "LOOP-R Engenharia: verificación y evals a fondo",
-          "href": "https://linnoff88-dev.github.io/arckhe-/es/",
+          "href": "https://linnoff88-dev.github.io/arckhe-formacao-webmcp-expert-v72/arckhe-/es/",
           "icone": "check"
         }
       ]

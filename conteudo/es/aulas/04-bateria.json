@@ -122,7 +122,7 @@
         {
           "rot": "Terminal · batería congelada",
           "icone": "terminal",
-          "conteudo": "cd ~/projetos/formacao-webmcp-expert-v72/kit\nnode scripts/bateria.mjs; echo \"saída: $?\""
+          "conteudo": "cd ~/projetos/arckhe-formacao-webmcp-expert-v72/kit\nnode scripts/bateria.mjs; echo \"saída: $?\""
         }
       ],
       "saida": {
@@ -147,7 +147,7 @@
         {
           "rot": "Terminal · página con el nombre antiguo",
           "icone": "x",
-          "conteudo": "cd ~/projetos/formacao-webmcp-expert-v72/kit\nE=$(bash scripts/copia.sh a4)\n# a regressêo: alguém cola um exemplo antigo que usa o nome de antes de 19/05/2026\nsed -i 's/const mc = document.modelContext; /const mc = navigator.modelContext; /' $E/pagina/ferramentas.mjs\ncd $E && node scripts/bateria.mjs sem nativo | grep -E \"FALHA|ok    \\[sem\\]|BATERIA\"; echo \"saída: ${PIPESTATUS[0]}\""
+          "conteudo": "cd ~/projetos/arckhe-formacao-webmcp-expert-v72/kit\nE=$(bash scripts/copia.sh a4)\n# a regressêo: alguém cola um exemplo antigo que usa o nome de antes de 19/05/2026\nsed -i 's/const mc = document.modelContext; /const mc = navigator.modelContext; /' $E/pagina/ferramentas.mjs\ncd $E && node scripts/bateria.mjs sem nativo | grep -E \"FALHA|ok    \\[sem\\]|BATERIA\"; echo \"saída: ${PIPESTATUS[0]}\""
         }
       ],
       "saida": {
@@ -168,7 +168,7 @@
         {
           "rot": "Terminal · casos.json alterado",
           "icone": "x",
-          "conteudo": "cd ~/projetos/formacao-webmcp-expert-v72/kit\nE=$(bash scripts/copia.sh a4c)\n# o erro comum: mudar o esperado para o teste passar\nsed -i 's/\"reservas\": 0/\"reservas\": 1/' $E/bateria/casos.json\ncd $E && node scripts/bateria.mjs mcp; echo \"saída: $?\""
+          "conteudo": "cd ~/projetos/arckhe-formacao-webmcp-expert-v72/kit\nE=$(bash scripts/copia.sh a4c)\n# o erro comum: mudar o esperado para o teste passar\nsed -i 's/\"reservas\": 0/\"reservas\": 1/' $E/bateria/casos.json\ncd $E && node scripts/bateria.mjs mcp; echo \"saída: $?\""
         }
       ]
     },
@@ -286,17 +286,17 @@
       "links": [
         {
           "t": "LOOP-R Engenharia: pruebas congeladas y evals a fondo",
-          "href": "https://linnoff88-dev.github.io/
+          "href": "https://linnoff88-dev.github.io/arckhe-formacao-webmcp-expert-v72/
           "icone": "check"
         },
         {
           "t": "Curso 2, clase 8: la batería de la página en los tres modos",
-          "href": "https://linnoff88-dev.github.io/
+          "href": "https://linnoff88-dev.github.io/arckhe-formacao-webmcp-expert-v72/
           "icone": "chip"
         },
         {
           "t": "Curso 3: a bateria de tarefas com agente de navegador",
-          "href": "https://linnoff88-dev.github.io/
+          "href": "https://linnoff88-dev.github.io/arckhe-formacao-webmcp-expert-v72/
           "icone": "robo"
         },
         {

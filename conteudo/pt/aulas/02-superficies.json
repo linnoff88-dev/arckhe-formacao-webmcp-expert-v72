@@ -122,7 +122,7 @@
         {
           "rot": "Terminal · clonar e instalar",
           "icone": "terminal",
-          "conteudo": "git clone -q https://github.com/linnoff88-dev/formacao-webmcp-expert-v72 ~/projetos/formacao-webmcp-expert-v72\ncd ~/projetos/formacao-webmcp-expert-v72/kit\nnpm ci --no-audit --no-fund 2>&1 | tail -2\nnpx playwright install chromium; echo \"saída: $?\""
+          "conteudo": "git clone -q https://github.com/linnoff88-dev/arckhe-formacao-webmcp-expert-v72 ~/projetos/formacao-webmcp-expert-v72\ncd ~/projetos/arckhe-formacao-webmcp-expert-v72/kit\nnpm ci --no-audit --no-fund 2>&1 | tail -2\nnpx playwright install chromium; echo \"saída: $?\""
         }
       ],
       "saida": {
@@ -165,7 +165,7 @@
         {
           "rot": "Terminal · três superfícies",
           "icone": "terminal",
-          "conteudo": "cd ~/projetos/formacao-webmcp-expert-v72/kit\nnode scripts/superficies.mjs nativo; echo \"saída: $?\""
+          "conteudo": "cd ~/projetos/arckhe-formacao-webmcp-expert-v72/kit\nnode scripts/superficies.mjs nativo; echo \"saída: $?\""
         }
       ],
       "saida": {
@@ -190,7 +190,7 @@
         {
           "rot": "Terminal · regra copiada no servidor",
           "icone": "x",
-          "conteudo": "cd ~/projetos/formacao-webmcp-expert-v72/kit\nE=$(bash scripts/copia.sh a2)\n# o erro comum: copiar a regra à mêo no servidor (e esquecer o filtro de vaga)\nsed -i 's/const oficinas = agenda.buscar(input);/const oficinas = agenda.buscar({}).filter(o => !input.tema || o.tema === input.tema);/' $E/servidor/mcp.mjs\ncd $E && node scripts/superficies.mjs nativo | grep -E \"→ of|SUPERF\"; echo \"saída: ${PIPESTATUS[0]}\""
+          "conteudo": "cd ~/projetos/arckhe-formacao-webmcp-expert-v72/kit\nE=$(bash scripts/copia.sh a2)\n# o erro comum: copiar a regra à mêo no servidor (e esquecer o filtro de vaga)\nsed -i 's/const oficinas = agenda.buscar(input);/const oficinas = agenda.buscar({}).filter(o => !input.tema || o.tema === input.tema);/' $E/servidor/mcp.mjs\ncd $E && node scripts/superficies.mjs nativo | grep -E \"→ of|SUPERF\"; echo \"saída: ${PIPESTATUS[0]}\""
         }
       ]
     },
@@ -313,12 +313,12 @@
         },
         {
           "t": "Curso 1: servidor MCP, transporte e ligar ao agente",
-          "href": "https://linnoff88-dev.github.io/
+          "href": "https://linnoff88-dev.github.io/arckhe-formacao-webmcp-expert-v72/
           "icone": "nuvem"
         },
         {
           "t": "Curso 2: a API WebMCP na página",
-          "href": "https://linnoff88-dev.github.io/
+          "href": "https://linnoff88-dev.github.io/arckhe-formacao-webmcp-expert-v72/
           "icone": "chip"
         }
       ]

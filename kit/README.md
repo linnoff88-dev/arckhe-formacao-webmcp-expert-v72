@@ -3,7 +3,7 @@
 A agenda de oficinas do curso 2, agora em produçêo: uma regra só (`pagina/oficinas.mjs`) servida pela tela, pelo WebMCP na página e por um servidor MCP; registro de chamadas; bateria congelada; vigia de spec; governança com botêo de desligar; relatório final. WebMCP = `document.modelContext`, rascunho do W3C Web Machine Learning Community Group de **16/10/2026** (experimental, pode mudar). MCP = revisêo **2026-07-28**. Versões fixadas em 19/10/2026.
 
 ```bash
-cd ~/projetos/formacao-webmcp-expert-v72/kit
+cd ~/projetos/arckhe-formacao-webmcp-expert-v72/kit
 npm ci && npx playwright install chromium
 node scripts/relatorio.mjs     # as sete verificações e o relatório datado (sem modelo, sem API paga)
 ```
@@ -19,4 +19,4 @@ node scripts/relatorio.mjs     # as sete verificações e o relatório datado (s
 | `lib/` | `navegador.mjs` (do curso 2: modos `sem`, `polyfill` com `@mcp-b/webmcp-polyfill` 6.0.3 nêo oficial, `nativo` com `--enable-features=WebMCPTesting`) e `mcp.mjs` (cliente MCP no mesmo processo) |
 | `blocos/`, `saidas/`, `capturar.sh` | os blocos "Terminal" do curso e as saídas capturadas |
 
-Curso: https://linnoff88-dev.github.io/ · conteúdo aberto e gratuito do ARCKHÉ AI.
+Curso: https://linnoff88-dev.github.io/arckhe-formacao-webmcp-expert-v72/ · conteúdo aberto e gratuito do ARCKHÉ AI.

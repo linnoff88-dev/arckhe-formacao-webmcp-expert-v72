@@ -1,4 +1,4 @@
-camadas · ~/projetos/formacao-webmcp-expert-v72/kit · 31 arquivos lidos
+camadas · ~/projetos/arckhe-formacao-webmcp-expert-v72/kit · 31 arquivos lidos
 ok    1 Descoberta               pagina/robots.txt
         estável (robots, sitemap); llms.txt sem efeito medido · onde: Formaçêo ARCKHÉSEO
 ok    2 Ferramentas              pagina/ferramentas.mjs

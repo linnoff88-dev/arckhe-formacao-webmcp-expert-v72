@@ -146,7 +146,7 @@
         {
           "rot": "Terminal · decisões do exemplo",
           "icone": "terminal",
-          "conteudo": "cd ~/projetos/formacao-webmcp-expert-v72/kit\nnode scripts/vizinhos.mjs; echo \"saída: $?\""
+          "conteudo": "cd ~/projetos/arckhe-formacao-webmcp-expert-v72/kit\nnode scripts/vizinhos.mjs; echo \"saída: $?\""
         }
       ],
       "saida": {
@@ -171,7 +171,7 @@
         {
           "rot": "Terminal · decisões ruins",
           "icone": "x",
-          "conteudo": "cd ~/projetos/formacao-webmcp-expert-v72/kit\nnode scripts/vizinhos.mjs vizinhos/ruim.json | grep -E \"PROBLEMA|VIZINHOS\"; echo \"saída: ${PIPESTATUS[0]}\""
+          "conteudo": "cd ~/projetos/arckhe-formacao-webmcp-expert-v72/kit\nnode scripts/vizinhos.mjs vizinhos/ruim.json | grep -E \"PROBLEMA|VIZINHOS\"; echo \"saída: ${PIPESTATUS[0]}\""
         }
       ]
     },
@@ -307,7 +307,7 @@
         },
         {
           "t": "Formaçêo ARCKHÉSEO: citaçêo nas IAs",
-          "href": "https://linnoff88-dev.github.io/
+          "href": "https://linnoff88-dev.github.io/arckhe-formacao-webmcp-expert-v72/
           "icone": "lupa"
         }
       ]
