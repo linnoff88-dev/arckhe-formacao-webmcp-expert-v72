@@ -2,10 +2,10 @@
   "slug": "governanca",
   "num": 7,
   "menu": "Governança",
-  "titulo": "Produçêo e governança: quem aprova ferramenta nova, versêo, desligar rápido",
+  "titulo": "Produção e governança: quem aprova ferramenta nova, versão, desligar rápido",
   "titulo_curto": "Aprovar e desligar",
   "minutos": 16,
-  "lead": "Ferramenta para agente é açêo do seu site feita por outro. Precisa de dono, data de aprovaçêo, nível de autonomia e um jeito de sair do ar em minutos, sem quebrar o formulário. Nesta aula o catálogo aprovado vira um arquivo que a página e o servidor leem, um script confere e um estado desliga.",
+  "lead": "Ferramenta para agente é ação do seu site feita por outro. Precisa de dono, data de aprovação, nível de autonomia e um jeito de sair do ar em minutos, sem quebrar o formulário. Nesta aula o catálogo aprovado vira um arquivo que a página e o servidor leem, um script confere e um estado desliga.",
   "objetivo": "pôr cada ferramenta num catálogo com dono, data e nível de autonomia, e desligar uma sem deploy de código nem quebrar o formulário.",
   "competencias": [
     "aprovar-ferramenta-com-nivel",
@@ -36,19 +36,19 @@
       "tipo": "diagrama",
       "titulo": "A vida de uma ferramenta",
       "sub": "Clique em cada etapa.",
-      "volta": "nova versêo",
+      "volta": "nova versão",
       "nos": [
         {
           "icone": "caneta",
           "titulo": "Proposta",
           "sub": "no código",
-          "detalhe": "Alguém escreve a ferramenta (página ou servidor). Enquanto nêo estiver no catálogo, ela nêo sai para agente nenhum."
+          "detalhe": "Alguém escreve a ferramenta (página ou servidor). Enquanto não estiver no catálogo, ela não sai para agente nenhum."
         },
         {
           "icone": "usuario",
-          "titulo": "Aprovaçêo",
+          "titulo": "Aprovação",
           "sub": "dono e nível",
-          "detalhe": "Entra no governanca.json com dono, aprovada_em e nível. Açêo com consequência fica no nível 1: propõe e espera a pessoa."
+          "detalhe": "Entra no governanca.json com dono, aprovada_em e nível. Ação com consequência fica no nível 1: propõe e espera a pessoa."
         },
         {
           "icone": "check",
@@ -65,16 +65,16 @@
         },
         {
           "icone": "arquivo",
-          "titulo": "Versêo",
+          "titulo": "Versão",
           "sub": "do catálogo",
-          "detalhe": "versao_catalogo muda a cada aprovaçêo; o contrato congelado da aula 4 muda junto, com motivo no commit."
+          "detalhe": "versao_catalogo muda a cada aprovação; o contrato congelado da aula 4 muda junto, com motivo no commit."
         }
       ]
     },
     {
       "tipo": "passos",
       "titulo": "Níveis de autonomia",
-      "sub": "Do modelo de constituiçêo de agentes do ARCKHÉ, aplicado às ferramentas do site.",
+      "sub": "Do modelo de constituição de agentes do ARCKHÉ, aplicado às ferramentas do site.",
       "passos": [
         {
           "titulo": "3",
@@ -97,14 +97,14 @@
           "sub": "propõe e espera",
           "texto": [
             "Prepara e espera a pessoa aprovar: o Confirmar da página, o MRTR do MCP.",
-            "No kit: reservar_vaga. Toda açêo com consequência fica aqui ou abaixo."
+            "No kit: reservar_vaga. Toda ação com consequência fica aqui ou abaixo."
           ]
         },
         {
           "titulo": "0",
-          "sub": "nêo toca",
+          "sub": "não toca",
           "texto": [
-            "Encaminha para uma pessoa. Nêo pode estar ativa.",
+            "Encaminha para uma pessoa. Não pode estar ativa.",
             "Ex.: cancelar a matrícula de alguém, estornar pagamento."
           ],
           "exemplo": {
@@ -117,12 +117,12 @@
     {
       "tipo": "codigo",
       "titulo": "O catálogo aprovado",
-      "sub": "A página lê com fetch (cache: no-store); o servidor lê do disco a cada requisiçêo. Sem o arquivo, nada sai: falha fechada.",
+      "sub": "A página lê com fetch (cache: no-store); o servidor lê do disco a cada requisição. Sem o arquivo, nada sai: falha fechada.",
       "blocos": [
         {
           "rot": "Arquivo · kit/pagina/governanca.json",
           "icone": "arquivo",
-          "conteudo": "{\n  \"versao_catalogo\": \"2026-10-19.1\",\n  \"spec_webmcp\": \"2026-10-16\",\n  \"protocolo_mcp\": \"2026-07-28\",\n  \"niveis\": {\n    \"3\": \"faz sozinho e registra\",\n    \"2\": \"faz e avisa o responsável\",\n    \"1\": \"propõe e espera a pessoa aprovar\",\n    \"0\": \"nêo toca: encaminha para uma pessoa\"\n  },\n  \"ferramentas\": [\n    { \"nome\": \"buscar_oficinas\", \"dono\": \"time do site\", \"nivel\": 3, \"aprovada_em\": \"2026-10-19\", \"estado\": \"ativa\", \"superficies\": [\"webmcp\", \"mcp\"] },\n    { \"nome\": \"listar_comentarios\", \"dono\": \"time do site\", \"nivel\": 3, \"aprovada_em\": \"2026-10-19\", \"estado\": \"ativa\", \"superficies\": [\"webmcp\"] },\n    { \"nome\": \"minhas_reservas\", \"dono\": \"time do site\", \"nivel\": 3, \"aprovada_em\": \"2026-10-19\", \"estado\": \"ativa\", \"superficies\": [\"webmcp\"] },\n    { \"nome\": \"reservar_vaga\", \"dono\": \"time do site\", \"nivel\": 1, \"aprovada_em\": \"2026-10-19\", \"estado\": \"ativa\", \"superficies\": [\"webmcp\", \"mcp\"] }\n  ]\n}"
+          "conteudo": "{\n  \"versao_catalogo\": \"2026-10-19.1\",\n  \"spec_webmcp\": \"2026-10-16\",\n  \"protocolo_mcp\": \"2026-07-28\",\n  \"niveis\": {\n    \"3\": \"faz sozinho e registra\",\n    \"2\": \"faz e avisa o responsável\",\n    \"1\": \"propõe e espera a pessoa aprovar\",\n    \"0\": \"não toca: encaminha para uma pessoa\"\n  },\n  \"ferramentas\": [\n    { \"nome\": \"buscar_oficinas\", \"dono\": \"time do site\", \"nivel\": 3, \"aprovada_em\": \"2026-10-19\", \"estado\": \"ativa\", \"superficies\": [\"webmcp\", \"mcp\"] },\n    { \"nome\": \"listar_comentarios\", \"dono\": \"time do site\", \"nivel\": 3, \"aprovada_em\": \"2026-10-19\", \"estado\": \"ativa\", \"superficies\": [\"webmcp\"] },\n    { \"nome\": \"minhas_reservas\", \"dono\": \"time do site\", \"nivel\": 3, \"aprovada_em\": \"2026-10-19\", \"estado\": \"ativa\", \"superficies\": [\"webmcp\"] },\n    { \"nome\": \"reservar_vaga\", \"dono\": \"time do site\", \"nivel\": 1, \"aprovada_em\": \"2026-10-19\", \"estado\": \"ativa\", \"superficies\": [\"webmcp\", \"mcp\"] }\n  ]\n}"
         }
       ]
     },
@@ -142,7 +142,7 @@
         "abas": [
           {
             "rot": "Saída capturada (19/10/2026)",
-            "html": "<pre>catálogo 2026-10-19.1 · 4 ferramentas (4 ativas) · código: 4 na página, 2 no servidor\nGOVERNANÇA: 0 problema(s)\nsaída: 0\nPROBLEMA reservar_vaga: tem consequência e está no nível 3 (máximo 1: propõe e espera a pessoa)\nPROBLEMA minhas_reservas: está no código (webmcp) mas nêo no catálogo aprovado\nPROBLEMA listar_comentarios: sem data de aprovaçêo (AAAA-MM-DD)\nGOVERNANÇA: 3 problema(s)\nsaída: 1</pre><p>O catálogo ruim põe reservar_vaga no nível 3 (faria sozinho), esquece minhas_reservas e nêo data a aprovaçêo de listar_comentarios.</p>"
+            "html": "<pre>catálogo 2026-10-19.1 · 4 ferramentas (4 ativas) · código: 4 na página, 2 no servidor\nGOVERNANÇA: 0 problema(s)\nsaída: 0\nPROBLEMA reservar_vaga: tem consequência e está no nível 3 (máximo 1: propõe e espera a pessoa)\nPROBLEMA minhas_reservas: está no código (webmcp) mas não no catálogo aprovado\nPROBLEMA listar_comentarios: sem data de aprovação (AAAA-MM-DD)\nGOVERNANÇA: 3 problema(s)\nsaída: 1</pre><p>O catálogo ruim põe reservar_vaga no nível 3 (faria sozinho), esquece minhas_reservas e não data a aprovação de listar_comentarios.</p>"
           }
         ]
       }
@@ -163,7 +163,7 @@
         "abas": [
           {
             "rot": "Saída capturada (19/10/2026)",
-            "html": "<pre>== Chromium 156.0.8078.4 (Playwright) · modo: nativo\nantes:  WebMCP 4 ferramentas · MCP 2 ferramentas\ndesligada: reservar_vaga (estado \"desligada\" no governanca.json, nenhum código mudou)\ndepois: WebMCP 3 ferramentas · MCP 1 ferramentas\nformulário: a pessoa reservou of-301 normalmente\nDESLIGAR: ok · reservar_vaga fora do WebMCP e do MCP, formulário funcionando\nsaída: 0</pre><p>Em produçêo, o mesmo vale ao publicar o governanca.json novo: a página lê sem cache na próxima carga, o servidor na próxima chamada. Agente com a página já aberta ainda vê a ferramenta até recarregar.</p>"
+            "html": "<pre>== Chromium 156.0.8078.4 (Playwright) · modo: nativo\nantes:  WebMCP 4 ferramentas · MCP 2 ferramentas\ndesligada: reservar_vaga (estado \"desligada\" no governanca.json, nenhum código mudou)\ndepois: WebMCP 3 ferramentas · MCP 1 ferramentas\nformulário: a pessoa reservou of-301 normalmente\nDESLIGAR: ok · reservar_vaga fora do WebMCP e do MCP, formulário funcionando\nsaída: 0</pre><p>Em produção, o mesmo vale ao publicar o governanca.json novo: a página lê sem cache na próxima carga, o servidor na próxima chamada. Agente com a página já aberta ainda vê a ferramenta até recarregar.</p>"
           }
         ]
       }
@@ -199,30 +199,30 @@
     {
       "tipo": "quiz",
       "titulo": "Teste da aula",
-      "sub": "A explicaçêo aparece depois da resposta.",
+      "sub": "A explicação aparece depois da resposta.",
       "perguntas": [
         {
           "p": "reservar_vaga tem consequência. Em que nível ela pode ficar?",
           "opcoes": [
-            "3, porque a anotaçêo consequentialHint já protege.",
+            "3, porque a anotação consequentialHint já protege.",
             "2, desde que avise o responsável depois.",
-            "1 ou 0: propõe e espera a pessoa, ou nêo toca.",
+            "1 ou 0: propõe e espera a pessoa, ou não toca.",
             "Qualquer um, se o servidor validar a entrada."
           ],
           "certa": 2,
-          "explica": "Açêo com consequência espera a pessoa (nível 1) ou vai para uma pessoa (0). A anotaçêo é um aviso ao agente, nêo a confirmaçêo; validar entrada nêo substitui o sim.",
+          "explica": "Ação com consequência espera a pessoa (nível 1) ou vai para uma pessoa (0). A anotação é um aviso ao agente, não a confirmação; validar entrada não substitui o sim.",
           "ref": "passos"
         },
         {
-          "p": "O governanca.json nêo carregou (erro de rede). O que a página do kit faz?",
+          "p": "O governanca.json não carregou (erro de rede). O que a página do kit faz?",
           "opcoes": [
-            "Registra todas as ferramentas do código, para nêo ficar sem nenhuma.",
+            "Registra todas as ferramentas do código, para não ficar sem nenhuma.",
             "Mostra um erro e trava o formulário até o arquivo voltar.",
-            "Usa a última versêo guardada no navegador do visitante.",
-            "Nêo registra nenhuma ferramenta e o formulário segue normal."
+            "Usa a última versão guardada no navegador do visitante.",
+            "Não registra nenhuma ferramenta e o formulário segue normal."
           ],
           "certa": 3,
-          "explica": "Falha fechada: sem catálogo aprovado, nenhuma ferramenta sai. O caminho da pessoa nêo depende do catálogo.",
+          "explica": "Falha fechada: sem catálogo aprovado, nenhuma ferramenta sai. O caminho da pessoa não depende do catálogo.",
           "ref": "codigo"
         },
         {
@@ -231,22 +231,22 @@
             "Ainda vê a ferramenta até a página recarregar.",
             "Perde a ferramenta na hora, sem recarregar.",
             "Recebe um erro de JavaScript na próxima chamada.",
-            "Passa a reservar sem confirmaçêo, pelo formulário."
+            "Passa a reservar sem confirmação, pelo formulário."
           ],
           "certa": 0,
           "explica": "A página lê o catálogo ao carregar. Desligar vale na próxima carga (e, no servidor MCP, na próxima chamada). Para corte imediato na página, seria preciso abortar o registro em tempo real: decida se o seu caso pede isso.",
           "ref": "codigo"
         },
         {
-          "p": "governanca.mjs acusou \"está no código mas nêo no catálogo aprovado\". O que isso evita?",
+          "p": "governanca.mjs acusou \"está no código mas não no catálogo aprovado\". O que isso evita?",
           "opcoes": [
             "Ferramenta com nome fora da regra de 1 a 128 caracteres.",
             "Ferramenta nova indo ao ar sem dono, data e nível.",
-            "Ferramenta com descriçêo curta demais para o agente.",
+            "Ferramenta com descrição curta demais para o agente.",
             "Ferramenta registrada duas vezes na mesma página."
           ],
           "certa": 1,
-          "explica": "É o portêo de aprovaçêo: escrever código nêo basta para expor a agente. As outras checagens (nome, descriçêo) sêo do validador de catálogo do curso 2.",
+          "explica": "É o portão de aprovação: escrever código não basta para expor a agente. As outras checagens (nome, descrição) são do validador de catálogo do curso 2.",
           "ref": "codigo"
         }
       ]
@@ -261,7 +261,7 @@
         },
         {
           "t": "Nível",
-          "texto": "Consequência fica no 1 (propõe e espera) ou no 0 (nêo toca)."
+          "texto": "Consequência fica no 1 (propõe e espera) ou no 0 (não toca)."
         },
         {
           "t": "Desligar",
@@ -274,12 +274,12 @@
       "titulo": "Para ir além",
       "links": [
         {
-          "t": "Constituiçêo de agentes: níveis de autonomia",
+          "t": "Constituição de agentes: níveis de autonomia",
           "href": "https://github.com/linnoff88-dev/constituicao-agentes",
           "icone": "escudo"
         },
         {
-          "t": "Curso 4: confirmaçêo e exposiçêo a fundo",
+          "t": "Curso 4: confirmação e exposição a fundo",
           "href": "https://linnoff88-dev.github.io/arckhe-formacao-webmcp-expert-v72/
           "icone": "cadeado"
         },

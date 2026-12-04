@@ -232,7 +232,7 @@
           "ref": "diagrama"
         },
         {
-          "p": "The watch exited with 3 (\"SEM CONCLUSêO\"). What does that mean?",
+          "p": "The watch exited with 3 (\"SEM CONCLUSÃO\"). What does that mean?",
           "opcoes": [
             "Three sources changed since the baseline.",
             "The spec has become stable and the watch can be turned off for good.",

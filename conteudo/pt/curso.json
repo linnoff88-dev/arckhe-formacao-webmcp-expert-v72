@@ -2,31 +2,31 @@
   "id": "formacao-webmcp-expert-v72",
   "lang": "pt-BR",
   "url": "https://linnoff88-dev.github.io/arckhe-formacao-webmcp-expert-v72/
-  "nome": "WebMCP em produçêo",
-  "sub": "Formaçêo WebMCP · curso 5",
+  "nome": "WebMCP em produção",
+  "sub": "Formação WebMCP · curso 5",
   "volta": {
     "t": "Área WebMCP",
     "href": "https://eventos.ARCKHÉ.pro/webmcp/"
   },
   "lado_card": {
-    "rot": "Formaçêo WebMCP",
+    "rot": "Formação WebMCP",
     "t": "Curso 5 de 6",
     "texto": "O último curso: uma regra servida pela tela, pelo WebMCP e pelo MCP, com registro, bateria congelada, vigia de spec, governança e relatório. O kit roda sem custo.",
     "link": "Abrir a pasta kit/ no GitHub",
     "href": "https://github.com/linnoff88-dev/arckhe-formacao-webmcp-expert-v72/tree/main/kit"
   },
-  "rodape": "ARCKHÉ AI · conteúdo aberto e gratuito · formato ARCKHÉ Learning v7.2 · Formaçêo WebMCP, curso 5 de 6 · <a href=\"https://eventos.ARCKHÉ.pro/webmcp/\">eventos.ARCKHÉ.pro/webmcp</a> · <a href=\"https://github.com/linnoff88-dev/arckhe-formacao-webmcp-expert-v72/tree/main/kit\">kit do curso no GitHub</a> · <a href=\"https://ARCKHÉ AI/\">ARCKHÉ AI</a>",
+  "rodape": "ARCKHÉ AI · conteúdo aberto e gratuito · formato ARCKHÉ Learning v7.2 · Formação WebMCP, curso 5 de 6 · <a href=\"https://eventos.ARCKHÉ.pro/webmcp/\">eventos.ARCKHÉ.pro/webmcp</a> · <a href=\"https://github.com/linnoff88-dev/arckhe-formacao-webmcp-expert-v72/tree/main/kit\">kit do curso no GitHub</a> · <a href=\"https://ARCKHÉ AI/\">ARCKHÉ AI</a>",
   "videos": {},
   "inicio": {
-    "kicker": "Formaçêo WebMCP · curso 5 de 6 · o último · 8 aulas",
-    "titulo": "WebMCP em produçêo: página, servidor, bateria e relatório",
-    "lead": "Sirva a mesma açêo pela tela, pelo WebMCP na página e por um servidor MCP, com uma regra só. Registre cada chamada, congele a bateria, vigie a spec e desligue uma ferramenta sem deploy. WebMCP é rascunho de 16/10/2026: produçêo aqui é preparar com teste, nêo apostar.",
+    "kicker": "Formação WebMCP · curso 5 de 6 · o último · 8 aulas",
+    "titulo": "WebMCP em produção: página, servidor, bateria e relatório",
+    "lead": "Sirva a mesma ação pela tela, pelo WebMCP na página e por um servidor MCP, com uma regra só. Registre cada chamada, congele a bateria, vigie a spec e desligue uma ferramenta sem deploy. WebMCP é rascunho de 16/10/2026: produção aqui é preparar com teste, não apostar.",
     "cta": "Começar pela aula 1",
     "cta2": {
-      "t": "Ver a área da formaçêo",
+      "t": "Ver a área da formação",
       "href": "https://eventos.ARCKHÉ.pro/webmcp/"
     },
-    "capa_alt": "Pequena sala de operaçêo escura com um monitor mostrando um navegador e um rack com luzes brancas, cabos ligados a um hub.",
+    "capa_alt": "Pequena sala de operação escura com um monitor mostrando um navegador e um rack com luzes brancas, cabos ligados a um hub.",
     "numeros": [
       {
         "v": "8",
@@ -53,29 +53,29 @@
         "itens": [
           "Quem fez o curso 2 (WebMCP na página) e o curso 4 (segurança), ou já registra ferramentas e roda um servidor MCP.",
           "Dev ou dono técnico que vai manter um site usado por agentes por meses, com a API ainda mudando.",
-          "Quem quer provar com teste, nêo com print, que o site funciona com e sem agente."
+          "Quem quer provar com teste, não com print, que o site funciona com e sem agente."
         ]
       },
       {
         "t": "O que você sai fazendo",
         "itens": [
-          "Servir uma açêo pela tela, pelo WebMCP e pelo MCP com a mesma regra.",
+          "Servir uma ação pela tela, pelo WebMCP e pelo MCP com a mesma regra.",
           "Registrar chamadas, erros, recusas e cancelamentos sem guardar dado pessoal.",
-          "Congelar a bateria e pegar a regressêo quando a spec ou o código mudam.",
+          "Congelar a bateria e pegar a regressão quando a spec ou o código mudam.",
           "Aprovar, versionar e desligar ferramentas pelo catálogo, sem deploy de código."
         ]
       },
       {
-        "t": "Onde este curso entra na Formaçêo WebMCP",
+        "t": "Onde este curso entra na Formação WebMCP",
         "itens": [
           "É o curso 5, o último: junta a página (curso 2), o servidor (curso 1), o olhar do agente (curso 3) e a segurança (curso 4).",
-          "Cada assunto que tem dono em outro curso vai por link; aqui fica a operaçêo.",
+          "Cada assunto que tem dono em outro curso vai por link; aqui fica a operação.",
           "Antes de começar: Node 20 ou mais novo, git e espaço em disco para o Chromium do Playwright."
         ]
       }
     ],
     "cursos": {
-      "titulo": "Os 6 cursos da formaçêo",
+      "titulo": "Os 6 cursos da formação",
       "sub": "Este é o curso 5, o último. A aula 8 junta as peças dos seis. Ordem sugerida: 0 → 1 → 2 → 3 → 4 → 5.",
       "abrir": "Abrir o curso",
       "itens": [
@@ -90,7 +90,7 @@
         {
           "rot": "Curso 1",
           "t": "Servidor MCP do seu serviço",
-          "l": "SDK oficial v2 na revisêo 2026-07-28: ferramentas, Streamable HTTP sem estado, MRTR, OAuth e MCP Apps.",
+          "l": "SDK oficial v2 na revisão 2026-07-28: ferramentas, Streamable HTTP sem estado, MRTR, OAuth e MCP Apps.",
           "href": "https://linnoff88-dev.github.io/arckhe-formacao-webmcp-expert-v72/
           "href_idioma": true,
           "img": "assets/img/cursos/mcp.jpg"
@@ -98,7 +98,7 @@
         {
           "rot": "Curso 2",
           "t": "WebMCP no seu site",
-          "l": "document.modelContext com detecçêo e fallback, ciclo de vida, anotações, confirmaçêo e bateria nos três modos.",
+          "l": "document.modelContext com detecção e fallback, ciclo de vida, anotações, confirmação e bateria nos três modos.",
           "href": "https://linnoff88-dev.github.io/arckhe-formacao-webmcp-expert-v72/
           "href_idioma": true,
           "img": "assets/img/cursos/site.jpg"
@@ -114,14 +114,14 @@
         {
           "rot": "Curso 4",
           "t": "Segurança entre site e agente",
-          "l": "Prompt injection, dado como dado, confirmaçêo, exposiçêo, servidor seguro e identidade de quem chega.",
+          "l": "Prompt injection, dado como dado, confirmação, exposição, servidor seguro e identidade de quem chega.",
           "href": "https://linnoff88-dev.github.io/arckhe-formacao-webmcp-expert-v72/
           "href_idioma": true,
           "img": "assets/img/cursos/seguranca.jpg"
         },
         {
           "rot": "Curso 5 · você está aqui",
-          "t": "WebMCP em produçêo",
+          "t": "WebMCP em produção",
           "l": "Três superfícies, registro, bateria congelada, vigia de spec, governança e o relatório do seu site.",
           "href": "https://linnoff88-dev.github.io/arckhe-formacao-webmcp-expert-v72/
           "img": "assets/img/cursos/expert.jpg"
@@ -143,7 +143,7 @@
     "dg_dica": "Clique em cada bloco do diagrama para ver o que ele faz.",
     "copiar": "Copiar",
     "copiado": "Copiado",
-    "selo_simulacao": "Simulaçêo: exemplo ilustrativo",
+    "selo_simulacao": "Simulação: exemplo ilustrativo",
     "selo_real": "Exemplo do repositório",
     "pronto_quando": "Pronto quando:",
     "fiz": "Fiz este exercício",
@@ -152,8 +152,8 @@
     "de": "de",
     "cert_tag": "competência",
     "correto": "Correto",
-    "errado": "Nêo é essa",
-    "quiz_aguarda": "Escolha uma alternativa. A explicaçêo aparece depois da sua tentativa.",
+    "errado": "Não é essa",
+    "quiz_aguarda": "Escolha uma alternativa. A explicação aparece depois da sua tentativa.",
     "proxima_pergunta": "Próxima pergunta",
     "quiz_ver": "Ver resultado",
     "quiz_fim": "Teste concluído",
@@ -180,7 +180,7 @@
     "baixar_ics": "Baixar para o calendário (.ics)",
     "ind_estudo": "Estudo (aulas)",
     "ind_pratica": "Prática declarada",
-    "ind_nota": "Prática = exercícios que você marcou como feitos. A comprovaçêo vem na prova da certificaçêo.",
+    "ind_nota": "Prática = exercícios que você marcou como feitos. A comprovação vem na prova da certificação.",
     "estudo": {
       "titulo": "Seu estudo",
       "continuar": "Continuar de onde parei",
@@ -193,7 +193,7 @@
       "notas": "Minhas anotações",
       "dados": "Copiar meus dados",
       "sem_testes": "Nenhum teste feito ainda. O teste fica no fim de cada aula.",
-      "nao_fez": "teste ainda nêo feito",
+      "nao_fez": "teste ainda não feito",
       "ultimo": "Último",
       "melhor": "Melhor",
       "tentativas": "tentativas",
@@ -202,21 +202,21 @@
       "rever": "Para rever",
       "resposta": "Resposta certa:",
       "ir_teste": "Refazer o teste",
-      "sem_notas": "Nenhuma anotaçêo ainda. Na aula, selecione um trecho do texto e toque em Marcar ou Anotar.",
+      "sem_notas": "Nenhuma anotação ainda. Na aula, selecione um trecho do texto e toque em Marcar ou Anotar.",
       "so_marcado": "(só marcado)",
       "marcar": "Marcar",
       "anotar": "Anotar",
       "salvar": "Salvar",
       "apagar": "Apagar marca",
       "fechar": "Fechar",
-      "nota_ph": "Escreva sua anotaçêo sobre este trecho…",
+      "nota_ph": "Escreva sua anotação sobre este trecho…",
       "um_bloco": "Marque dentro de um parágrafo só.",
-      "nao_marca": "Este trecho nêo pode ser marcado.",
-      "dados_exp": "Seu progresso, suas anotações e as notas dos testes ficam só neste navegador. Baixe uma cópia (.json) para guardar ou para continuar em outro computador ou navegador; lá, carregue a cópia. Carregar soma com o que já existe e nêo apaga nada.",
+      "nao_marca": "Este trecho não pode ser marcado.",
+      "dados_exp": "Seu progresso, suas anotações e as notas dos testes ficam só neste navegador. Baixe uma cópia (.json) para guardar ou para continuar em outro computador ou navegador; lá, carregue a cópia. Carregar soma com o que já existe e não apaga nada.",
       "exportar": "Baixar cópia",
       "importar": "Carregar cópia",
       "import_ok": "Cópia carregada ({n} itens). Atualizando a página…",
-      "import_erro": "Arquivo nêo reconhecido. Nada foi alterado.",
+      "import_erro": "Arquivo não reconhecido. Nada foi alterado.",
       "import_outro": "Esta cópia é de outro curso. Nada foi alterado.",
       "export_ok": "Cópia baixada."
     },
@@ -228,7 +228,7 @@
     "conv_ruim": "Escolha fraca",
     "conv_fim": "Fim da conversa",
     "conv_placar": "Você fez {p} de {m} pontos possíveis.",
-    "conv_licao": "Liçêo:",
+    "conv_licao": "Lição:",
     "conv_recomecar": "Recomeçar a conversa",
     "conv_feita": "Seu melhor placar: {p} de {m} pontos."
   },

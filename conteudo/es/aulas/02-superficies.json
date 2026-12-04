@@ -153,7 +153,7 @@
         {
           "rot": "Fragmento · kit/servidor/mcp.mjs",
           "icone": "arquivo",
-          "conteudo": "// O estado do serviço fica FORA da fábrica: o protocolo nêo guarda sessêo, o seu serviço guarda o dado.\nexport const agenda = criarAgenda();"
+          "conteudo": "// O estado do serviço fica FORA da fábrica: o protocolo não guarda sessão, o seu serviço guarda o dado.\nexport const agenda = criarAgenda();"
         }
       ]
     },
@@ -190,7 +190,7 @@
         {
           "rot": "Terminal · regla copiada en el servidor",
           "icone": "x",
-          "conteudo": "cd ~/projetos/arckhe-formacao-webmcp-expert-v72/kit\nE=$(bash scripts/copia.sh a2)\n# o erro comum: copiar a regra à mêo no servidor (e esquecer o filtro de vaga)\nsed -i 's/const oficinas = agenda.buscar(input);/const oficinas = agenda.buscar({}).filter(o => !input.tema || o.tema === input.tema);/' $E/servidor/mcp.mjs\ncd $E && node scripts/superficies.mjs nativo | grep -E \"→ of|SUPERF\"; echo \"saída: ${PIPESTATUS[0]}\""
+          "conteudo": "cd ~/projetos/arckhe-formacao-webmcp-expert-v72/kit\nE=$(bash scripts/copia.sh a2)\n# o erro comum: copiar a regra à mão no servidor (e esquecer o filtro de vaga)\nsed -i 's/const oficinas = agenda.buscar(input);/const oficinas = agenda.buscar({}).filter(o => !input.tema || o.tema === input.tema);/' $E/servidor/mcp.mjs\ncd $E && node scripts/superficies.mjs nativo | grep -E \"→ of|SUPERF\"; echo \"saída: ${PIPESTATUS[0]}\""
         }
       ]
     },

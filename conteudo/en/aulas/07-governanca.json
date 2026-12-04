@@ -122,7 +122,7 @@
         {
           "rot": "File · kit/pagina/governanca.json",
           "icone": "arquivo",
-          "conteudo": "{\n  \"versao_catalogo\": \"2026-10-19.1\",\n  \"spec_webmcp\": \"2026-10-16\",\n  \"protocolo_mcp\": \"2026-07-28\",\n  \"niveis\": {\n    \"3\": \"faz sozinho e registra\",\n    \"2\": \"faz e avisa o responsável\",\n    \"1\": \"propõe e espera a pessoa aprovar\",\n    \"0\": \"nêo toca: encaminha para uma pessoa\"\n  },\n  \"ferramentas\": [\n    { \"nome\": \"buscar_oficinas\", \"dono\": \"time do site\", \"nivel\": 3, \"aprovada_em\": \"2026-10-19\", \"estado\": \"ativa\", \"superficies\": [\"webmcp\", \"mcp\"] },\n    { \"nome\": \"listar_comentarios\", \"dono\": \"time do site\", \"nivel\": 3, \"aprovada_em\": \"2026-10-19\", \"estado\": \"ativa\", \"superficies\": [\"webmcp\"] },\n    { \"nome\": \"minhas_reservas\", \"dono\": \"time do site\", \"nivel\": 3, \"aprovada_em\": \"2026-10-19\", \"estado\": \"ativa\", \"superficies\": [\"webmcp\"] },\n    { \"nome\": \"reservar_vaga\", \"dono\": \"time do site\", \"nivel\": 1, \"aprovada_em\": \"2026-10-19\", \"estado\": \"ativa\", \"superficies\": [\"webmcp\", \"mcp\"] }\n  ]\n}"
+          "conteudo": "{\n  \"versao_catalogo\": \"2026-10-19.1\",\n  \"spec_webmcp\": \"2026-10-16\",\n  \"protocolo_mcp\": \"2026-07-28\",\n  \"niveis\": {\n    \"3\": \"faz sozinho e registra\",\n    \"2\": \"faz e avisa o responsável\",\n    \"1\": \"propõe e espera a pessoa aprovar\",\n    \"0\": \"não toca: encaminha para uma pessoa\"\n  },\n  \"ferramentas\": [\n    { \"nome\": \"buscar_oficinas\", \"dono\": \"time do site\", \"nivel\": 3, \"aprovada_em\": \"2026-10-19\", \"estado\": \"ativa\", \"superficies\": [\"webmcp\", \"mcp\"] },\n    { \"nome\": \"listar_comentarios\", \"dono\": \"time do site\", \"nivel\": 3, \"aprovada_em\": \"2026-10-19\", \"estado\": \"ativa\", \"superficies\": [\"webmcp\"] },\n    { \"nome\": \"minhas_reservas\", \"dono\": \"time do site\", \"nivel\": 3, \"aprovada_em\": \"2026-10-19\", \"estado\": \"ativa\", \"superficies\": [\"webmcp\"] },\n    { \"nome\": \"reservar_vaga\", \"dono\": \"time do site\", \"nivel\": 1, \"aprovada_em\": \"2026-10-19\", \"estado\": \"ativa\", \"superficies\": [\"webmcp\", \"mcp\"] }\n  ]\n}"
         }
       ]
     },
@@ -142,7 +142,7 @@
         "abas": [
           {
             "rot": "Captured output (10/19/2026)",
-            "html": "<pre>catálogo 2026-10-19.1 · 4 ferramentas (4 ativas) · código: 4 na página, 2 no servidor\nGOVERNANÇA: 0 problema(s)\nsaída: 0\nPROBLEMA reservar_vaga: tem consequência e está no nível 3 (máximo 1: propõe e espera a pessoa)\nPROBLEMA minhas_reservas: está no código (webmcp) mas nêo no catálogo aprovado\nPROBLEMA listar_comentarios: sem data de aprovaçêo (AAAA-MM-DD)\nGOVERNANÇA: 3 problema(s)\nsaída: 1</pre><p>The bad catalog puts reservar_vaga at level 3 (it would act alone), forgets minhas_reservas, and doesn't date the approval of listar_comentarios.</p>"
+            "html": "<pre>catálogo 2026-10-19.1 · 4 ferramentas (4 ativas) · código: 4 na página, 2 no servidor\nGOVERNANÇA: 0 problema(s)\nsaída: 0\nPROBLEMA reservar_vaga: tem consequência e está no nível 3 (máximo 1: propõe e espera a pessoa)\nPROBLEMA minhas_reservas: está no código (webmcp) mas não no catálogo aprovado\nPROBLEMA listar_comentarios: sem data de aprovação (AAAA-MM-DD)\nGOVERNANÇA: 3 problema(s)\nsaída: 1</pre><p>The bad catalog puts reservar_vaga at level 3 (it would act alone), forgets minhas_reservas, and doesn't date the approval of listar_comentarios.</p>"
           }
         ]
       }
@@ -238,7 +238,7 @@
           "ref": "codigo"
         },
         {
-          "p": "governanca.mjs flagged \"está no código mas nêo no catálogo aprovado\" (in the code but not in the approved catalog). What does that prevent?",
+          "p": "governanca.mjs flagged \"está no código mas não no catálogo aprovado\" (in the code but not in the approved catalog). What does that prevent?",
           "opcoes": [
             "A tool whose name breaks the 1-to-128-character rule.",
             "A new tool going live without an owner, date, and level.",

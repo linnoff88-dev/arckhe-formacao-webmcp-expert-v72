@@ -5,8 +5,8 @@
   "titulo": "Projeto final: seu site + servidor + bateria + relatório",
   "titulo_curto": "Projeto final e relatório",
   "minutos": 20,
-  "lead": "O projeto final junta as peças: a página com ferramentas, o servidor MCP com a mesma regra, a bateria congelada, o registro, a vigia e o catálogo aprovado. Um script roda as sete verificações e escreve o relatório datado do site. Você sai com ele e com o plano de manutençêo para quando a spec mudar.",
-  "objetivo": "juntar as sete verificações num relatório datado do seu site e sair com o plano de manutençêo para quando a spec mudar.",
+  "lead": "O projeto final junta as peças: a página com ferramentas, o servidor MCP com a mesma regra, a bateria congelada, o registro, a vigia e o catálogo aprovado. Um script roda as sete verificações e escreve o relatório datado do site. Você sai com ele e com o plano de manutenção para quando a spec mudar.",
+  "objetivo": "juntar as sete verificações num relatório datado do seu site e sair com o plano de manutenção para quando a spec mudar.",
   "competencias": [
     "gerar-relatorio-de-prontidao",
     "adaptar-o-kit-ao-proprio-site",
@@ -27,7 +27,7 @@
     },
     {
       "icone": "calendario",
-      "t": "O plano de manutençêo com datas"
+      "t": "O plano de manutenção com datas"
     }
   ],
   "hero_alt": "Robô humanoide industrial de visor preto numa bancada escura olhando um monitor com navegador, enquanto uma pessoa revisa um relatório impresso.",
@@ -53,7 +53,7 @@
           "titulo": "Bateria",
           "sub": "congelada",
           "saida": "24 verificações em quatro modos.",
-          "passo": "Requer o degrau 1. Contrato e casos com hash; a regressêo do nome antigo pega."
+          "passo": "Requer o degrau 1. Contrato e casos com hash; a regressão do nome antigo pega."
         },
         {
           "aula": "vigiar",
@@ -62,7 +62,7 @@
           "titulo": "Vigia",
           "sub": "API que muda",
           "saida": "Base gravada e vigia rodando.",
-          "passo": "Requer o degrau 2. Mudou a fonte: bateria, leitura, correçêo."
+          "passo": "Requer o degrau 2. Mudou a fonte: bateria, leitura, correção."
         },
         {
           "aula": "projeto",
@@ -75,7 +75,7 @@
         }
       ],
       "resultado": {
-        "titulo": "Ao final da formaçêo",
+        "titulo": "Ao final da formação",
         "texto": "Site com ferramentas na página e no servidor, igual sem a API, com bateria, vigia, catálogo e relatório.",
         "total": "26 exercícios"
       },
@@ -97,7 +97,7 @@
         "abas": [
           {
             "rot": "Saída capturada (19/10/2026)",
-            "html": "<pre>ok    Camadas (aula 1) · CAMADAS: 8/8 com evidência\nok    Uma açêo, três superfícies (aula 2) · SUPERFÍCIES: 3/3 iguais na busca · 3/3 reservas esperaram a pessoa\nok    Registro de chamadas (aula 3) · REGISTRO: 8 chamadas · ok 3 · erro 1 · recusado 2 · cancelado 1 · pediu-pessoa 1 · dado pessoal no registro: nêo\nok    Bateria congelada (aula 4) · BATERIA: 24/24 ok\nok    Protocolos vizinhos (aula 5) · VIZINHOS: 8 protocolos · 8 decisões · 0 problema(s)\nok    Vigia da spec (aula 6) · VIGIA: 7/7 iguais à base · nada a fazer\nok    Governança (aula 7) · GOVERNANÇA: 0 problema(s)\nRELATÓRIO: 7/7 verificações ok → relatorio/RELATORIO-2026-10-19.md\nsaída: 0</pre><p>A vigia é a única verificaçêo que depende de rede. Sem rede, ela sai com 3 e o relatório marca \"sem conclusêo\", nêo \"ok\".</p>"
+            "html": "<pre>ok    Camadas (aula 1) · CAMADAS: 8/8 com evidência\nok    Uma ação, três superfícies (aula 2) · SUPERFÍCIES: 3/3 iguais na busca · 3/3 reservas esperaram a pessoa\nok    Registro de chamadas (aula 3) · REGISTRO: 8 chamadas · ok 3 · erro 1 · recusado 2 · cancelado 1 · pediu-pessoa 1 · dado pessoal no registro: não\nok    Bateria congelada (aula 4) · BATERIA: 24/24 ok\nok    Protocolos vizinhos (aula 5) · VIZINHOS: 8 protocolos · 8 decisões · 0 problema(s)\nok    Vigia da spec (aula 6) · VIGIA: 7/7 iguais à base · nada a fazer\nok    Governança (aula 7) · GOVERNANÇA: 0 problema(s)\nRELATÓRIO: 7/7 verificações ok → relatorio/RELATORIO-2026-10-19.md\nsaída: 0</pre><p>A vigia é a única verificação que depende de rede. Sem rede, ela sai com 3 e o relatório marca \"sem conclusão\", não \"ok\".</p>"
           }
         ]
       }
@@ -132,7 +132,7 @@
           ]
         },
         {
-          "titulo": "Operaçêo",
+          "titulo": "Operação",
           "sub": "catálogo e vigia",
           "texto": [
             "governanca.json com dono, data e nível; base da vigia gravada; decisões dos vizinhos.",
@@ -140,7 +140,7 @@
           ],
           "exemplo": {
             "rot": "Lembrete",
-            "texto": "Polyfill só no ensaio, nunca em produçêo. Token do origin trial com a data de fim (Chrome 156) na agenda."
+            "texto": "Polyfill só no ensaio, nunca em produção. Token do origin trial com a data de fim (Chrome 156) na agenda."
           }
         }
       ]
@@ -167,9 +167,9 @@
         },
         {
           "id": "e3",
-          "titulo": "E3 · Plano de manutençêo",
+          "titulo": "E3 · Plano de manutenção",
           "min": "10 min",
-          "texto": "Gere o plano abaixo e acrescente as datas: próxima vigia, fim do origin trial (Chrome 156) e próxima revisêo das decisões dos vizinhos.",
+          "texto": "Gere o plano abaixo e acrescente as datas: próxima vigia, fim do origin trial (Chrome 156) e próxima revisão das decisões dos vizinhos.",
           "pronto": "Você baixou o plano (.md ou .ics) e ele tem as três datas."
         }
       ]
@@ -178,7 +178,7 @@
       "tipo": "gerador",
       "titulo": "Gere o seu plano com datas",
       "sub": "Escolha a data de início e quanto tempo você tem por semana.",
-      "curso": "WebMCP em produçêo",
+      "curso": "WebMCP em produção",
       "horas_padrao": 4,
       "degraus": [
         {
@@ -215,7 +215,7 @@
         }
       ],
       "txt": {
-        "titulo": "Plano — WebMCP em produçêo",
+        "titulo": "Plano — WebMCP em produção",
         "inicio": "Início",
         "ritmo": "Ritmo",
         "termino": "Término previsto",
@@ -230,18 +230,18 @@
     {
       "tipo": "quiz",
       "titulo": "Teste da aula",
-      "sub": "A explicaçêo aparece depois da resposta.",
+      "sub": "A explicação aparece depois da resposta.",
       "perguntas": [
         {
-          "p": "O relatório saiu com 6/7: a vigia marcou \"sem conclusêo\". O que isso diz?",
+          "p": "O relatório saiu com 6/7: a vigia marcou \"sem conclusão\". O que isso diz?",
           "opcoes": [
             "Que a spec mudou e o site precisa sair do ar.",
             "Que a bateria passou, mas o servidor MCP caiu.",
             "Que faltou rede para ler as fontes; repita com rede.",
-            "Que o catálogo tem uma ferramenta sem aprovaçêo."
+            "Que o catálogo tem uma ferramenta sem aprovação."
           ],
           "certa": 2,
-          "explica": "Saída 3 da vigia = nêo leu as fontes. O relatório separa isso de \"ok\" e de \"FALHA\" para ninguém confundir falta de rede com \"nada mudou\".",
+          "explica": "Saída 3 da vigia = não leu as fontes. O relatório separa isso de \"ok\" e de \"FALHA\" para ninguém confundir falta de rede com \"nada mudou\".",
           "ref": "codigo"
         },
         {
@@ -269,7 +269,7 @@
           "ref": "codigo"
         },
         {
-          "p": "Qual curso da formaçêo ensina a testar o site com um agente de navegador de verdade?",
+          "p": "Qual curso da formação ensina a testar o site com um agente de navegador de verdade?",
           "opcoes": [
             "Curso 1, servidor MCP do seu serviço.",
             "Curso 3, agentes de navegador.",
@@ -292,17 +292,17 @@
         },
         {
           "t": "Seu site",
-          "texto": "Regra num módulo, portas finas, casos congelados e operaçêo com dono."
+          "texto": "Regra num módulo, portas finas, casos congelados e operação com dono."
         },
         {
-          "t": "Manutençêo",
+          "t": "Manutenção",
           "texto": "A spec vai mudar: vigia, bateria, leitura e relatório de novo."
         }
       ]
     },
     {
       "tipo": "links",
-      "titulo": "A Formaçêo WebMCP completa",
+      "titulo": "A Formação WebMCP completa",
       "links": [
         {
           "t": "Curso 0 · Base: como os agentes usam um site hoje",
@@ -330,7 +330,7 @@
           "icone": "cadeado"
         },
         {
-          "t": "Área WebMCP: diagnóstico e formaçêo",
+          "t": "Área WebMCP: diagnóstico e formação",
           "href": "https://eventos.ARCKHÉ.pro/webmcp/",
           "icone": "camadas"
         }
